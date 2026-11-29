@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "overnight": [
-    "미국 증시 휴장 (주말) · 다음 장은 현지 11/30(월)",
-    "11/27(금) 단축장 마감: 나스닥 +2.3% · S&P500 +1.6% · 다우 +1.2%",
-    "필라델피아 반도체지수 +4.7% · 샌디스크 +16% · AI주 저가 매수",
-    "29일 새벽 비트코인 약 $59,300 · 이더리움 약 $1,645 (24시간 1% 안팎 하락)",
+    "미국 증시 휴장 (주말) · 다음 장은 오늘 밤 23:30 개장",
+    "비트코인 약 $60,400 (5시경 · 24시간 약 +2%) · 이더리움 약 $1,650 (0시경)",
     "달러/원 1,337.9원 (11/27 종가) · 미 10년물 약 4.93% (11/27 마감)",
-    "미 현물 비트코인 ETF 11월 순유출 $5B 넘음 · 월간 사상 최대"
+    "OPEC+ 장관급 회의 종료 · 2027년 산유량 목표 못 정하고 6월로 연기",
+    "미 현물 비트코인 ETF 11월 순유출 약 $5.8B · 월간 최대 (11/27 기준)",
+    "WLFI 하루 새 반토막 · 바이낸스 선물 포지션 자동 종료 경위 조사 중"
   ],
   "schedule": [
-    {"when": "11/29 (일)", "what": "OPEC+ 장관급 회의 (2027년 산유량 정책 논의)", "impact": 2, "why": "재지 않음 · 유가 관련 일정이라 낮게"},
     {"when": "12/01 (화) 06시쯤", "what": "MSCI 지수 개편 반영: 스트래티지(MSTR) 편출 (미 현지 11/30 장 마감)", "impact": 2, "why": "재지 않음 · 지수 개편이라 낮게"},
     {"when": "12/02 (수) 06시쯤", "what": "마벨 테크놀로지(MRVL) 회계 3분기 실적 발표 (미 현지 12/01 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 큰 기업 실적이라 낮게"},
     {"when": "12/04 (금) 22:30", "what": "미국 11월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/10 (목) 06시쯤", "what": "브로드컴 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
-    {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"}
+    {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
+    {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
+    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"}
   ],
   "sources": [
-    "https://megaeconomy.co.kr/news/newsview.php?ncode=1065572874083005",
-    "https://view.asiae.co.kr/article/2026112715394199343",
-    "https://m.news.nate.com/view/20261128n04513",
-    "https://www.tokenpost.kr/news/briefing/445929",
-    "https://www.blockmedia.co.kr/archives/1171825",
-    "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/",
+    "https://www.blockmedia.co.kr/archives/1171911",
+    "https://www.tokenpost.kr/news/briefing/446169",
+    "https://www.news1.kr/finance/market-exr/6368663",
+    "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html",
+    "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/",
     "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-    "https://www.opec.org/pr-detail/2033620-1-november-2026.html"
+    "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+    "https://cointelegraph.com/news/msci-confirms-strategys-removal-from-indexes-end-november"
   ]
 }
