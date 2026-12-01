@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "overnight": [
-    "미국 증시(11/30 마감): 나스닥 +1.45% · S&P500 +0.65% · 다우 +0.10%",
-    "AI주 반등 주도: 알파벳 · 앤트로픽 · 마이크론 급등 (11월 월간은 3대 지수 모두 하락)",
-    "비트코인 약 $58,200 (6시경 · 24시간 −3%대) · 이더리움 약 $1,630 (−2~3%)",
-    "달러/원 1,324.8원 (11/30 종가) · 미 10년물 약 4.93% (11/30 마감)",
-    "비트코인 11월 낙폭 2022년 이후 최대 · 미 현물 ETF 11월 순유출 $5.78B(11/27 기준)",
-    "달러지수 20개월 만의 고점 · CME 페드워치 12월 금리 인상 확률 90%대 후반"
+    "미국 증시(12/01 마감): 나스닥 +1.31% · S&P500 +0.81% · 다우 +0.22%",
+    "엔비디아 등 반도체 · AI주 반등 주도 (11월 급락 뒤 AI 투자심리 회복)",
+    "비트코인 약 $60,600 (6시경 · 24시간 +4%대) · 이더리움 약 $1,690 (+4%대)",
+    "달러/원 1,326.1원 (12/01 종가) · 미 10년물 금리 5% 선 회복",
+    "미 구인건수 · ISM 제조업 예상 상회, 유가 WTI +4.9% 급등",
+    "12월 FOMC 금리 인상 확률 95% 이상 (CME 페드워치)"
   ],
   "schedule": [
-    {"when": "12/02 (수) 06시쯤", "what": "마벨 테크놀로지(MRVL) 회계 3분기 실적 발표 (미 현지 12/01 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 큰 기업 실적이라 낮게"},
     {"when": "12/03 (목) 06시쯤", "what": "세일즈포스(CRM) 회계 3분기 실적 발표 (미 현지 12/02 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 큰 기업 실적이라 낮게"},
     {"when": "12/04 (금) 22:30", "what": "미국 11월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"}
+    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
+    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"}
   ],
   "sources": [
-    "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-    "https://www.newspim.com/news/view/20261201000015",
-    "https://view.asiae.co.kr/article/2026113015340211466",
-    "https://www.tokenpost.kr/news/briefing/446770",
-    "https://www.blockmedia.co.kr/archives/1172392",
-    "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak",
+    "https://news.mtn.co.kr/article/2026120206131727634",
+    "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+    "https://view.asiae.co.kr/article/2026120115370759012",
+    "https://www.tokenpost.kr/news/briefing/447462",
+    "https://247wallst.com/investing/2026/12/01/sp-500-spx-looks-to-snap-3-month-losing-streak-but-a-95-chance-of-a-fed-rate-hike-threatens-the-rally/",
     "https://www.bls.gov/schedule/2026/12_sched_list.htm",
     "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "https://www.stocktitan.net/news/AVGO/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-4dl464vxvr5e.html",
-    "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+    "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
   ]
 }
