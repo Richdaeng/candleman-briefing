@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "overnight": [
-    "미국 증시(12/01 마감): 나스닥 +1.31% · S&P500 +0.81% · 다우 +0.22%",
-    "엔비디아 등 반도체 · AI주 반등 주도 (11월 급락 뒤 AI 투자심리 회복)",
-    "비트코인 약 $60,600 (6시경 · 24시간 +4%대) · 이더리움 약 $1,690 (+4%대)",
-    "달러/원 1,326.1원 (12/01 종가) · 미 10년물 금리 5% 선 회복",
-    "미 구인건수 · ISM 제조업 예상 상회, 유가 WTI +4.9% 급등",
-    "12월 FOMC 금리 인상 확률 95% 이상 (CME 페드워치)"
+    "미국 증시(12/02 마감): 나스닥 −0.45% · S&P500 보합 · 다우 +0.63%",
+    "엔비디아 약 −3% · 필라델피아 반도체지수 −2.59% (중국 칩 반출 논란)",
+    "비트코인 약 $59,650 (06시경 · 24시간 −1.4%) · 이더리움 약 $1,675 (소폭 하락)",
+    "달러/원 1,326.2원 (12/02 종가) · 미 10년물 5.07~5.08%",
+    "WTI $86.99 (+0.7% · 호르무즈 긴장) · 12/09 FOMC 인상 기대 거의 확실시",
+    "국회 가상자산 과세 2029년으로 4번째 유예 (12/02 본회의 통과)"
   ],
   "schedule": [
-    {"when": "12/03 (목) 06시쯤", "what": "세일즈포스(CRM) 회계 3분기 실적 발표 (미 현지 12/02 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 큰 기업 실적이라 낮게"},
+    {"when": "12/04 (금) 00:00", "what": "엔비디아 황 CEO 미 상원 은행위 청문회 · AI 칩 수출통제 (미 현지 12/03 10:00 · 예정)", "impact": 2, "why": "재지 않음 · 청문회라 낮게"},
     {"when": "12/04 (금) 22:30", "what": "미국 11월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
@@ -18,15 +18,15 @@
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"}
   ],
   "sources": [
-    "https://news.mtn.co.kr/article/2026120206131727634",
-    "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-    "https://view.asiae.co.kr/article/2026120115370759012",
-    "https://www.tokenpost.kr/news/briefing/447462",
-    "https://247wallst.com/investing/2026/12/01/sp-500-spx-looks-to-snap-3-month-losing-streak-but-a-95-chance-of-a-fed-rate-hike-threatens-the-rally/",
+    "https://www.etoday.co.kr/news/view/2656089",
+    "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003",
+    "https://www.blockmedia.co.kr/archives/1173431",
+    "https://www.blockmedia.co.kr/archives/1173420",
+    "https://www.news1.kr/finance/market-exr/6373701",
+    "https://www.news1.kr/world/usa-canada/6374155",
+    "https://www.etoday.co.kr/news/view/2656095",
+    "https://www.fnnews.com/news/202612022307529318",
     "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
-    "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   ]
 }
