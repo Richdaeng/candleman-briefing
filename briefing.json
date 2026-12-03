@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "overnight": [
-    "미국 증시(12/02 마감): 나스닥 −0.45% · S&P500 보합 · 다우 +0.63%",
-    "엔비디아 약 −3% · 필라델피아 반도체지수 −2.59% (중국 칩 반출 논란)",
-    "비트코인 약 $59,650 (06시경 · 24시간 −1.4%) · 이더리움 약 $1,675 (소폭 하락)",
-    "달러/원 1,326.2원 (12/02 종가) · 미 10년물 5.07~5.08%",
-    "WTI $86.99 (+0.7% · 호르무즈 긴장) · 12/09 FOMC 인상 기대 거의 확실시",
-    "국회 가상자산 과세 2029년으로 4번째 유예 (12/02 본회의 통과)"
+    "미국 증시(12/03 마감): 나스닥 +0.34% · S&P500 +0.06% · 다우 −0.20%",
+    "필라델피아 반도체지수 +3.90% (전날 −2.59% 반등) · 엔비디아는 청문회 속 약세",
+    "비트코인 약 $52,000 (06시경 · 24시간 약 −12%) · 이더리움 약 $1,600",
+    "비트코인 장중 2년여 만의 최저 · NSA 양자 · AI 암호 위협 경고 여파",
+    "달러/원 1,321.3원 (12/03 종가) · 미 10년물 5.08~5.09%",
+    "신규 실업수당 청구 18.1만건 (1969년 이후 최저) · FOMC 25bp 인상 확률 90%대"
   ],
   "schedule": [
-    {"when": "12/04 (금) 00:00", "what": "엔비디아 황 CEO 미 상원 은행위 청문회 · AI 칩 수출통제 (미 현지 12/03 10:00 · 예정)", "impact": 2, "why": "재지 않음 · 청문회라 낮게"},
     {"when": "12/04 (금) 22:30", "what": "미국 11월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
-    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"}
+    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"},
+    {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"}
   ],
   "sources": [
-    "https://www.etoday.co.kr/news/view/2656089",
-    "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003",
-    "https://www.blockmedia.co.kr/archives/1173431",
-    "https://www.blockmedia.co.kr/archives/1173420",
-    "https://www.news1.kr/finance/market-exr/6373701",
-    "https://www.news1.kr/world/usa-canada/6374155",
-    "https://www.etoday.co.kr/news/view/2656095",
-    "https://www.fnnews.com/news/202612022307529318",
-    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    "https://www.etoday.co.kr/news/view/2656717",
+    "https://www.newspim.com/news/view/20261204000027",
+    "https://view.asiae.co.kr/article/2026120315395870796",
+    "https://www.news1.kr/finance/general-stock/6375275",
+    "https://www.news1.kr/world/international-economy/6375722",
+    "https://www.blockmedia.co.kr/archives/1174271",
+    "https://www.etoday.co.kr/news/view/2656719",
+    "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+    "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   ]
 }
