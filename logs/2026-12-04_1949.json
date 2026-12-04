@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "started_utc": "2026-12-04T10:47:14+00:00",
+  "seconds": 161.3,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 48,
+    "output_tokens": 14199,
+    "cache_creation_input_tokens": 94747,
+    "cache_read_input_tokens": 979036,
+    "web_search_requests": 27,
+    "web_fetch_requests": 4,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 23,
+        "input_tokens": 48,
+        "output_tokens": 14199,
+        "cache_creation_input_tokens": 94747,
+        "cache_read_input_tokens": 979036
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 48,
+      "output_tokens": 14199,
+      "cache_creation_input_tokens": 94747,
+      "cache_read_input_tokens": 979036,
+      "web_search_requests": 27,
+      "web_fetch_requests": 4,
+      "iterations": 23,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 23,
+          "input_tokens": 48,
+          "output_tokens": 14199,
+          "cache_creation_input_tokens": 94747,
+          "cache_read_input_tokens": 979036
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 161.3
+    }
+  ],
+  "queries": [
+    "stock market close December 3 2026 Dow S&P Nasdaq",
+    "비트코인 이더리움 가격 12월 4일",
+    "10-year Treasury yield December 3 2026",
+    "달러 원 환율 12월 3일 마감 2026",
+    "뉴욕마감 12월 3일 2026",
+    "한국은행 금통위 2026 일정 12월",
+    "FOMC December 8-9 2026",
+    "뉴욕증시 마감 다우 나스닥 S&P500 12월4일",
+    "CPI November 2026 release date December",
+    "bitcoin price today December 4 2026",
+    "November jobs report December 4 2026 release",
+    "2026 FOMC meeting schedule December 8-9",
+    "원·달러 환율 마감 4일 오후 3시30분",
+    "젠슨 황 청문회 엔비디아 수출 규제 3일",
+    "양자 암호 우려 비트코인 폭락 NSA",
+    "미 국채 10년물 금리 뉴욕마감 3일 엔비디아",
+    "Broadcom earnings date December 2026",
+    "CPI November 2026 release December 10",
+    "달러 원 환율 주간거래 종가 12월 4일",
+    "10-year Treasury yield settles Thursday December 3",
+    "Micron earnings date December 2026",
+    "FedWatch December 2026 rate hike probability",
+    "Oracle earnings date December 2026",
+    "advance monthly retail sales November 2026 release date census",
+    "Broadcom fourth quarter fiscal year 2026 financial results conference call December",
+    "Micron fiscal first quarter 2027 results conference call December 17",
+    "Oracle second quarter fiscal year 2027 results December 14 announce date"
+  ],
+  "fetched": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://www.coingecko.com/",
+    "https://coinmarketcap.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [
+    "검색 · 가져오기 결과에 없던 출처 1개를 뺌: https://news.futunn.com/en/post/1006371065/us-treasury-yields-retreat-market-focuses-on-employment-data-and-the-federal-reserve-s-interest-rate-decision-this-month"
+  ],
+  "errors": [],
+  "dropped": [
+    "비트코인·이더리움 정확한 가격·24시간 등락률: 시각·출처마다 −8.4%~−12.3%로 다르고, 같은 시각 두 출처가 없음",
+    "미 10년물 마감 금리: 5.056%(futunn)·5.059%(Weekend Spread)·5.08%(뉴스1)로 엇갈리고, CNBC는 1bp 넘게 상승이라고 함",
+    "Weekend Spread의 지수 값(나스닥 +0.51%, 다우 −0.27%)은 다른 마감 기사와 달라 쓰지 않음",
+    "FedWatch 12월 25bp 인상 확률: 92%·92.5%·95%로 달라 숫자 없이 '90%대'로만 씀",
+    "원/달러 장중 저점 '2년2개월' 대 '2년3개월 만 최저'가 기사마다 달라 뺌"
+  ],
+  "numbers": {
+    "checked": 6,
+    "not_found": [],
+    "evidence_chars": 201863
+  },
+  "brief": {
+    "date": "2026-12-04",
+    "overnight": [
+      "미국 증시: 나스닥 +0.34% · S&P500 +0.06% · 다우 −0.20%",
+      "필라델피아 반도체지수 +3.9%, AMD 등 반도체주 강세 · 보안주 급등",
+      "비트코인 5만1천달러 선 · 이더리움 1,600달러 아래로 급락함",
+      "NSA 양자내성암호 전환 권고에 암호 보안 우려 커져 코인 매도 몰림",
+      "젠슨 황, 상원 청문회서 AI칩 中 밀반출 인정 · 수출규제 논의 부각",
+      "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5%대 유지"
+    ],
+    "schedule": [
+      {
+        "when": "12/04 (금) 22:30",
+        "what": "미국 11월 고용보고서(비농업)",
+        "impact": 4,
+        "why": "과거 발표 날 미 국채금리 변동 1.45배"
+      },
+      {
+        "when": "12/10 (목) 04:00",
+        "what": "미국 FOMC 금리 결정",
+        "impact": 4,
+        "why": "과거 결정 날 미국 주식 변동 1.38배"
+      },
+      {
+        "when": "12/10 (목) 06시쯤",
+        "what": "브로드컴 실적 발표",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/10 (목) 22:30",
+        "what": "미국 11월 CPI",
+        "impact": 4,
+        "why": "과거 발표 날 미국 주식 변동 1.39배"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매",
+        "impact": 1,
+        "why": "작은 지표 수준으로 매김"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 실적 발표",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      }
+    ],
+    "sources": [
+      "https://www.blockmedia.co.kr/archives/1174249",
+      "https://news.mtn.co.kr/article/2026120406350363738",
+      "https://biz.sbs.co.kr/article/20000350768",
+      "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006",
+      "https://www.fnnews.com/news/202612041537381209",
+      "https://view.asiae.co.kr/article/2026120415332048052",
+      "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+      "https://www.tokenpost.kr/news/briefing/449162",
+      "https://www.ittimes.com/news/articleView.html?idxno=88315"
+    ]
+  }
+}

@@ -1,17 +1,17 @@
 {
   "date": "2026-12-04",
   "overnight": [
-    "미국 증시 혼조 마감: 다우 하락 · 나스닥 상승 · S&P500 거의 변동 없음",
-    "사이버보안주 급등함 — NSA 등 미 당국의 양자내성암호 전환 촉구 영향",
-    "비트코인 $52,300 (−12%) · 이더리움 $1,610 (−3%) (06:10 기준)",
-    "AI 암호해독 우려로 비트코인 장중 2024년 8월 이후 최저 기록함",
-    "엔비디아 젠슨 황 CEO, 미 상원 은행위원회 청문회 출석함",
-    "달러/원 1,321.3원 (12/03 종가) · 연준 12/9 금리 인상 예상 우세"
+    "미국 증시: 나스닥 +0.34% · S&P500 +0.06% · 다우 −0.20%",
+    "필라델피아 반도체지수 +3.9%, AMD 등 반도체주 강세 · 보안주 급등",
+    "비트코인 5만1천달러 선 · 이더리움 1,600달러 아래로 급락함",
+    "NSA 양자내성암호 전환 권고에 암호 보안 우려 커져 코인 매도 몰림",
+    "젠슨 황, 상원 청문회서 AI칩 中 밀반출 인정 · 수출규제 논의 부각",
+    "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5%대 유지"
   ],
   "schedule": [
     {
       "when": "12/04 (금) 22:30",
-      "what": "미국 11월 고용(비농업) 발표",
+      "what": "미국 11월 고용보고서(비농업)",
       "impact": 4,
       "why": "과거 발표 날 미 국채금리 변동 1.45배"
     },
@@ -29,21 +29,15 @@
     },
     {
       "when": "12/10 (목) 22:30",
-      "what": "미국 11월 CPI 발표",
+      "what": "미국 11월 CPI",
       "impact": 4,
       "why": "과거 발표 날 미국 주식 변동 1.39배"
     },
     {
-      "when": "12/15 (화) 22:30",
-      "what": "미국 11월 PPI 발표",
-      "impact": 1,
-      "why": "작은 물가지표 수준으로 봄"
-    },
-    {
       "when": "12/16 (수) 22:30",
-      "what": "미국 11월 소매판매 발표",
-      "impact": 2,
-      "why": "PCE 같은 소비지표 수준(재지 않음)"
+      "what": "미국 11월 소매판매",
+      "impact": 1,
+      "why": "작은 지표 수준으로 매김"
     },
     {
       "when": "12/18 (금) 06시쯤",
@@ -53,13 +47,14 @@
     }
   ],
   "sources": [
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "https://www.bls.gov/schedule/news_release/current_year.asp",
-    "https://www.census.gov/retail/release_schedule.html",
-    "https://investors.broadcom.com/",
-    "https://coinmarketcap.com/coins/",
-    "https://www.blockchain.com/explorer/prices",
-    "https://view.asiae.co.kr/article/2026120315395870796",
-    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encrypt"
+    "https://www.blockmedia.co.kr/archives/1174249",
+    "https://news.mtn.co.kr/article/2026120406350363738",
+    "https://biz.sbs.co.kr/article/20000350768",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006",
+    "https://www.fnnews.com/news/202612041537381209",
+    "https://view.asiae.co.kr/article/2026120415332048052",
+    "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+    "https://www.tokenpost.kr/news/briefing/449162",
+    "https://www.ittimes.com/news/articleView.html?idxno=88315"
   ]
 }
