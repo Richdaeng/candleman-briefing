@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "overnight": [
-    "미국 증시(12/03 마감): 나스닥 +0.34% · S&P500 +0.06% · 다우 −0.20%",
-    "필라델피아 반도체지수 +3.90% (전날 −2.59% 반등) · 엔비디아는 청문회 속 약세",
-    "비트코인 약 $52,000 (06시경 · 24시간 약 −12%) · 이더리움 약 $1,600",
-    "비트코인 장중 2년여 만의 최저 · NSA 양자 · AI 암호 위협 경고 여파",
-    "달러/원 1,321.3원 (12/03 종가) · 미 10년물 5.08~5.09%",
-    "신규 실업수당 청구 18.1만건 (1969년 이후 최저) · FOMC 25bp 인상 확률 90%대"
+    "미국 증시(12/04 금 마감): 나스닥 −2.4% · S&P500 −1.5% · 다우 −0.8%",
+    "엔비디아 약 −8% (10-Q 제출 지연 보도) · 오픈AI 매출 목표 미달 보도에 AI주 급락",
+    "11월 미국 비농업 고용 −6,000명 (예상 +9만 안팎) · 실업률 4.0%",
+    "금리선물 12월 FOMC 25bp 인상 확률 90% 넘음 (고용 발표 뒤에도 유지)",
+    "비트코인 약 $48,300 (2년여 만에 5만 달러 아래) · 이더리움 약 $1,530 (06시경)",
+    "달러/원 1,322.7원 (12/04 종가) · 미 국채금리는 고용 발표 뒤 하락"
   ],
   "schedule": [
-    {"when": "12/04 (금) 22:30", "what": "미국 11월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
+    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 밤 · 합의 없으면 12/12부터 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"}
   ],
   "sources": [
-    "https://www.etoday.co.kr/news/view/2656717",
-    "https://www.newspim.com/news/view/20261204000027",
-    "https://view.asiae.co.kr/article/2026120315395870796",
-    "https://www.news1.kr/finance/general-stock/6375275",
-    "https://www.news1.kr/world/international-economy/6375722",
-    "https://www.blockmedia.co.kr/archives/1174271",
-    "https://www.etoday.co.kr/news/view/2656719",
-    "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-    "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
-    "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    "https://www.etoday.co.kr/news/view/2657201",
+    "https://www.g-enews.com/article/Economy/2026/12/202612050630425929e250e8e188_1",
+    "https://www.news1.kr/world/usa-canada/6376988",
+    "https://view.asiae.co.kr/article/2026120415332048052",
+    "https://www.blockmedia.co.kr/archives/1174856",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "https://pluang.com/en/news-feed/micron-technology-umumkan-hasil-kuartal-pertama-fiskal-17-desember-2026",
+    "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
   ]
 }
