@@ -1,60 +1,67 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "overnight": [
-    "미국 증시: 나스닥 +0.34% · S&P500 +0.06% · 다우 −0.20%",
-    "필라델피아 반도체지수 +3.9%, AMD 등 반도체주 강세 · 보안주 급등",
-    "비트코인 5만1천달러 선 · 이더리움 1,600달러 아래로 급락함",
-    "NSA 양자내성암호 전환 권고에 암호 보안 우려 커져 코인 매도 몰림",
-    "젠슨 황, 상원 청문회서 AI칩 中 밀반출 인정 · 수출규제 논의 부각",
-    "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5%대 유지"
+    "미국 증시: 나스닥 −2.4% · S&P500 −1.5% · 다우 −0.8%",
+    "오픈AI 매출 부진 보도 · 엔비디아 보고서 지연 우려에 AI주 급락, 오라클 −9.4%",
+    "미 11월 비농업 고용 6,000명 감소 · 실업률 4.0%",
+    "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5.0% (고용 부진에 하락)",
+    "비트코인 5만달러 붕괴 뒤 4만달러대 급락 · 이더리움 동반 급락",
+    "양자컴퓨터 암호 해독 우려 겹치며 코인 매도 확산"
   ],
   "schedule": [
     {
-      "when": "12/04 (금) 22:30",
-      "what": "미국 11월 고용보고서(비농업)",
-      "impact": 4,
-      "why": "과거 발표 날 미 국채금리 변동 1.45배"
+      "when": "12/08 (화) 22:30",
+      "what": "미국 10월 무역수지 발표",
+      "impact": 1,
+      "why": "작은 지표로 분류"
     },
     {
       "when": "12/10 (목) 04:00",
-      "what": "미국 FOMC 금리 결정",
+      "what": "미국 FOMC 금리 결정 · 경제전망 발표",
       "impact": 4,
-      "why": "과거 결정 날 미국 주식 변동 1.38배"
+      "why": "과거 결정 날 미국 주식 변동 평소의 1.4배"
     },
     {
       "when": "12/10 (목) 06시쯤",
-      "what": "브로드컴 실적 발표",
+      "what": "브로드컴 실적 발표 (장 마감 뒤)",
       "impact": 3,
-      "why": "반도체 대형주 실적(재지 않음)"
+      "why": "반도체 대형주 실적 (재지 않음)"
     },
     {
       "when": "12/10 (목) 22:30",
-      "what": "미국 11월 CPI",
+      "what": "미국 11월 CPI 발표",
       "impact": 4,
-      "why": "과거 발표 날 미국 주식 변동 1.39배"
+      "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"
+    },
+    {
+      "when": "12/15 (화) 22:30",
+      "what": "미국 11월 PPI 발표",
+      "impact": 1,
+      "why": "작은 지표로 분류"
     },
     {
       "when": "12/16 (수) 22:30",
-      "what": "미국 11월 소매판매",
+      "what": "미국 11월 소매판매 발표",
       "impact": 1,
-      "why": "작은 지표 수준으로 매김"
+      "why": "잰 값 없어 낮은 쪽으로 매김"
     },
     {
       "when": "12/18 (금) 06시쯤",
-      "what": "마이크론 실적 발표",
+      "what": "마이크론 실적 발표 (장 마감 뒤)",
       "impact": 3,
-      "why": "반도체 대형주 실적(재지 않음)"
+      "why": "반도체 대형주 실적 (재지 않음)"
     }
   ],
   "sources": [
-    "https://www.blockmedia.co.kr/archives/1174249",
-    "https://news.mtn.co.kr/article/2026120406350363738",
-    "https://biz.sbs.co.kr/article/20000350768",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006",
+    "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php",
+    "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+    "https://m.news.nate.com/view/20261205n01676",
+    "https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed",
     "https://www.fnnews.com/news/202612041537381209",
     "https://view.asiae.co.kr/article/2026120415332048052",
-    "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
-    "https://www.tokenpost.kr/news/briefing/449162",
-    "https://www.ittimes.com/news/articleView.html?idxno=88315"
+    "https://www.blockmedia.co.kr/archives/1174877",
+    "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-4-2026/"
   ]
 }

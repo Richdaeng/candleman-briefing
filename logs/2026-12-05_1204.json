@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "started_utc": "2026-12-05T03:01:22+00:00",
+  "seconds": 163.0,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 50,
+    "output_tokens": 13584,
+    "cache_creation_input_tokens": 74997,
+    "cache_read_input_tokens": 826730,
+    "web_search_requests": 25,
+    "web_fetch_requests": 5,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 24,
+        "input_tokens": 50,
+        "output_tokens": 13584,
+        "cache_creation_input_tokens": 74997,
+        "cache_read_input_tokens": 826730
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 50,
+      "output_tokens": 13584,
+      "cache_creation_input_tokens": 74997,
+      "cache_read_input_tokens": 826730,
+      "web_search_requests": 25,
+      "web_fetch_requests": 5,
+      "iterations": 24,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 24,
+          "input_tokens": 50,
+          "output_tokens": 13584,
+          "cache_creation_input_tokens": 74997,
+          "cache_read_input_tokens": 826730
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 163.0
+    }
+  ],
+  "queries": [
+    "비트코인 시세 12월 5일",
+    "10-year Treasury yield December 4 2026",
+    "BLS CPI release November 2026 December release date",
+    "뉴욕마감 12월 4일 2026",
+    "FOMC December 8-9 2026 meeting",
+    "원달러 환율 12월 4일 마감 2026",
+    "jobs report November 2026 payrolls",
+    "Stock market today December 4 2026 Dow S&P 500 Nasdaq close",
+    "Nvidia delay quarterly report 10-Q December 2026",
+    "bitcoin price today falls below $45,000",
+    "FedWatch December 2026 rate hike probability",
+    "한국은행 금통위 2027년 1월 일정",
+    "Broadcom earnings date December 2026",
+    "미 국채 10년물 금리 4일 뉴욕채권 마감",
+    "Micron earnings date December 2026 fiscal first quarter",
+    "Oracle shares fall OpenAI revenue December 4 2026",
+    "bitcoin ether price December 5 2026",
+    "Broadcom to announce fourth quarter fiscal year 2026 financial results",
+    "Census advance retail sales November 2026 release date",
+    "Oracle announces date second quarter fiscal 2027 earnings",
+    "Micron to report fiscal first quarter results December 17 2026 conference call time",
+    "비트코인 이더리움 시세 5일 오전",
+    "cryptocurrency prices coingecko",
+    "bitcoin price ethereum price today crypto market December 5 2026",
+    "crypto market cap today bitcoin ether 24h"
+  ],
+  "fetched": [
+    "https://www.bea.gov/news/schedule",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://www.coingecko.com/",
+    "https://coinmarketcap.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [
+    "일정 3: when 을 src 로 다시 셈 — '12/10 (목) 06:00쯤' → '12/10 (목) 06시쯤'",
+    "일정 7: when 을 src 로 다시 셈 — '12/18 (금) 06:00쯤' → '12/18 (금) 06시쯤'"
+  ],
+  "errors": [],
+  "dropped": [
+    "비트코인 가격 · 24시간 등락률: CoinGecko $43,506.71(−18.1%) · CoinMarketCap $45,216.64(−13.97%) · The Block $44,521.91(−16.01%)로 서로 달라 뺌",
+    "이더리움 가격 · 24시간 등락률: CoinGecko $1,370.01(−15.4%) · CoinMarketCap $1,418.85(−11.96%) · The Block $1,404.19(−13.12%)로 서로 달라 뺌",
+    "미 10년물: 블록미디어 5.016% · ETF Trends 5.01%로 소수 둘째 자리가 갈려 5.0%로만 씀 (CNBC 5.028%는 장중 기사라 안 씀)",
+    "11월 비농업 예상치: 9만명(블록미디어) · 8.2만명(BabyPips)으로 달라 뺌",
+    "CME FedWatch 12월 0.25%p 인상 확률 92.6% · 94.6%는 조회 시점이 달라 뺌 (반반이 아니라 FOMC +1 없음)",
+    "오라클 실적 발표(12/14 보도)는 회사 IR로 날짜 확인 안 돼 일정에서 뺌"
+  ],
+  "numbers": {
+    "checked": 8,
+    "not_found": [],
+    "evidence_chars": 186081
+  },
+  "brief": {
+    "date": "2026-12-05",
+    "overnight": [
+      "미국 증시: 나스닥 −2.4% · S&P500 −1.5% · 다우 −0.8%",
+      "오픈AI 매출 부진 보도 · 엔비디아 보고서 지연 우려에 AI주 급락, 오라클 −9.4%",
+      "미 11월 비농업 고용 6,000명 감소 · 실업률 4.0%",
+      "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5.0% (고용 부진에 하락)",
+      "비트코인 5만달러 붕괴 뒤 4만달러대 급락 · 이더리움 동반 급락",
+      "양자컴퓨터 암호 해독 우려 겹치며 코인 매도 확산"
+    ],
+    "schedule": [
+      {
+        "when": "12/08 (화) 22:30",
+        "what": "미국 10월 무역수지 발표",
+        "impact": 1,
+        "why": "작은 지표로 분류"
+      },
+      {
+        "when": "12/10 (목) 04:00",
+        "what": "미국 FOMC 금리 결정 · 경제전망 발표",
+        "impact": 4,
+        "why": "과거 결정 날 미국 주식 변동 평소의 1.4배"
+      },
+      {
+        "when": "12/10 (목) 06시쯤",
+        "what": "브로드컴 실적 발표 (장 마감 뒤)",
+        "impact": 3,
+        "why": "반도체 대형주 실적 (재지 않음)"
+      },
+      {
+        "when": "12/10 (목) 22:30",
+        "what": "미국 11월 CPI 발표",
+        "impact": 4,
+        "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"
+      },
+      {
+        "when": "12/15 (화) 22:30",
+        "what": "미국 11월 PPI 발표",
+        "impact": 1,
+        "why": "작은 지표로 분류"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 1,
+        "why": "잰 값 없어 낮은 쪽으로 매김"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 실적 발표 (장 마감 뒤)",
+        "impact": 3,
+        "why": "반도체 대형주 실적 (재지 않음)"
+      }
+    ],
+    "sources": [
+      "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php",
+      "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+      "https://m.news.nate.com/view/20261205n01676",
+      "https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/",
+      "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed",
+      "https://www.fnnews.com/news/202612041537381209",
+      "https://view.asiae.co.kr/article/2026120415332048052",
+      "https://www.blockmedia.co.kr/archives/1174877",
+      "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-4-2026/"
+    ]
+  }
+}
