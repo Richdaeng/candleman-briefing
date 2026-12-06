@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "overnight": [
-    "미국 증시 휴장 (주말) · 12/4 마감 나스닥 −2.4% · S&P500 −1.5% · 다우 −0.8%",
-    "비트코인 약 $43,300 (−10%) · 이더리움 약 $1,320 (−14%) (06시경)",
-    "미 NSA 양자내성암호 전환 촉구(12/2) 뒤 양자 공포 속 코인 급락",
-    "11월 미국 고용 −6,000명 (예상 +9만 안팎) · 12/9 FOMC 인상 기대 유지",
-    "엔비디아 −7.8% (12/4 · 10-Q 제출 연기 · 내부통제 취약 공시)",
-    "달러/원 1,322.7원 (12/04 종가) · 미 10년물 5.02% (12/04 마감)"
+    "미국 증시 휴장 (주말) · 정규장 12/7(월) 23:30 개장",
+    "비트코인 약 $46,700 (+8%대) · 이더리움 약 $1,450 (+10%대) (05시경)",
+    "달러/원 1,322.7원 (12/04 종가)",
+    "트럼프, 연준에 소폭 아닌 대폭 금리 인하 요구 (미 현지 12/6)",
+    "12/10 새벽 FOMC 25bp 인상 확률 94.6% (CME 페드워치, 12/4 기준)",
+    "주말 비트코인 한때 4만달러 초반(2024년 1월 이후 최저) · 양자 우려"
   ],
   "schedule": [
-    {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/09)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/09 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
+    {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/9)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
+    {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/9 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/12 (토)", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
-    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표지만 CPI보다 낮게"},
+    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
+    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 같은 물가 지표 PCE 수준"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"}
   ],
   "sources": [
-    "https://news.mtn.co.kr/article/2026120506532434134",
-    "https://www.news1.kr/world/usa-canada/6376988",
-    "https://www.news1.kr/finance/market-exr/6376597",
-    "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-    "https://www.blockmedia.co.kr/archives/1175251",
-    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "https://www.tokenpost.kr/news/briefing/450415",
+    "https://www.blockmedia.co.kr/archives/1175365",
+    "https://en.coinotag.com/bitcoin-btc-climbs-8-trump-giant-rate-cut-demand",
+    "https://www.news1.kr/finance/market-exr/6376625",
+    "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "https://www.bls.gov/schedule/2026/12_sched_list.htm",
     "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-    "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
-    "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
+    "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+    "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
   ]
 }
