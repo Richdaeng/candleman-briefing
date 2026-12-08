@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "overnight": [
-    "미국 증시: 나스닥 −1.5% · S&P500 −1.0% · 다우 −0.7%",
-    "테슬라 10%대 급락(스페이스X 합병 결렬) · 엔비디아 약세(10-Q 제출 지연)",
-    "마이크론 −6.8% · 브로드컴 −2.2% (반도체주 동반 약세)",
-    "비트코인 약 $47,650 (+2%) · 이더리움 약 $1,455 (+0.4%) (06시경)",
-    "비트코인 주말 $4만1천 안팎 급락 뒤 반등 · 양자컴 우려 진정",
-    "달러/원 1,314.4원 (12/07 종가) · 미 10년물 약 5.0%"
+    "미국 증시: 나스닥 +0.8% · S&P500 +0.5% · 다우 +0.6%",
+    "전날 AI 매도 뒤 기술주 반등 · 소프트웨어(마이크로소프트·팔란티어) 강세",
+    "FOMC 8일 개막 · 0.25%p 인상 확률 90%대 중반 · 결정 한국시간 10일 04:00",
+    "비트코인 약 $47,000 · 이더리움 약 $1,430 (밤사이) · 증시와 달리 약세",
+    "달러/원 1,320.2원 (12/08 종가) · 미 10년물 5.00%"
   ],
   "schedule": [
-    {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/9)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
+    {"when": "12/10 (목) 04:00", "what": "미국 FOMC 기준금리 결정 (미 현지 12/9) · 04:30 워시 의장 기자회견", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/10 (목) 06시쯤", "what": "브로드컴(AVGO) 회계 4분기 실적 발표 (미 현지 12/9 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/10 (목)", "what": "엔비디아 분기보고서(10-Q) 제출 시한 (미 현지 12/9 · 연장 마감)", "impact": 2, "why": "재지 않음 · 엔비디아 실적(3)보다 낮게"},
     {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
     {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 (미 현지 12/11 자정 · 합의 없으면 셧다운)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
-    {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"}
+    {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
+    {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 2점"}
   ],
   "sources": [
-    "https://www.fnnews.com/news/202612071538006403",
-    "https://www.newspim.com/news/view/20261208000027",
-    "https://www.local10.com/news/2026/12/07/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/",
-    "https://www.blockmedia.co.kr/archives/1175949",
-    "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "https://news.mtn.co.kr/article/2026120906254028626",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://view.asiae.co.kr/article/2026120815411557797",
+    "https://www.tokenpost.kr/news/economy/451830",
+    "https://www.tokenpost.kr/news/briefing/451733",
     "https://www.bls.gov/schedule/news_release/cpi.htm",
-    "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026",
-    "https://www.tipranks.com/news/micron-reports-q1-earnings-on-december-17-who-owns-the-stock-as-mu-slides",
-    "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-    "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    "https://investors.broadcom.com/events/event-details/q4-2026-broadcom-earnings-conference-call",
+    "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+    "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+    "https://www.businesstoday.com.my/2026/12/01/boj-likely-to-increase-rates-later-this-month/"
   ]
 }
