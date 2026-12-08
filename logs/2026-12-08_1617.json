@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-08",
+  "started_utc": "2026-12-08T07:15:03+00:00",
+  "seconds": 126.9,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 26,
+    "output_tokens": 11791,
+    "cache_creation_input_tokens": 62918,
+    "cache_read_input_tokens": 265699,
+    "web_search_requests": 25,
+    "web_fetch_requests": 4,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 12,
+        "input_tokens": 26,
+        "output_tokens": 11791,
+        "cache_creation_input_tokens": 62918,
+        "cache_read_input_tokens": 265699
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 26,
+      "output_tokens": 11791,
+      "cache_creation_input_tokens": 62918,
+      "cache_read_input_tokens": 265699,
+      "web_search_requests": 25,
+      "web_fetch_requests": 4,
+      "iterations": 12,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 12,
+          "input_tokens": 26,
+          "output_tokens": 11791,
+          "cache_creation_input_tokens": 62918,
+          "cache_read_input_tokens": 265699
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 126.8
+    }
+  ],
+  "queries": [
+    "비트코인 이더리움 가격 12월 8일",
+    "뉴욕증시 마감 다우 나스닥 S&P500 12월8일",
+    "뉴욕마감 12월 7일 2026",
+    "달러 원 환율 마감 12월 7일 2026",
+    "10-year Treasury yield December 7 2026",
+    "FOMC December 8-9 2026 meeting",
+    "bitcoin price December 8 2026",
+    "stocks close December 7 2026 Dow S&P Nasdaq",
+    "CME FedWatch December 2026 hike 50 basis points probability",
+    "한국은행 금통위 12월 2026 일정",
+    "뉴욕채권 12월 7일 국채 10년물 금리 마감",
+    "Oracle earnings date December 2026",
+    "November 2026 CPI release date BLS December",
+    "Micron earnings date December 2026",
+    "10-year Treasury yield settles December 7 2026",
+    "Broadcom earnings date December 2026",
+    "원달러 환율 12월 8일 주간거래 마감",
+    "테슬라 스페이스X 합병 무산 엔비디아 분기보고서 연기",
+    "retail sales November 2026 release date census December",
+    "Micron to report fiscal first quarter results December 17 2026 investors.micron.com",
+    "엔비디아 5.7% 하락 분기보고서 제출 지연 7일",
+    "Broadcom to announce fourth quarter fiscal year 2026 financial results December 9",
+    "bitcoin ethereum price today December 8 2026 24h",
+    "이더리움 가격 12월 8일 오후 하락",
+    "비트코인 시세 12월 8일 오후 4시"
+  ],
+  "fetched": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://coinmarketcap.com/",
+    "https://www.coingecko.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [],
+  "errors": [],
+  "dropped": [
+    "미 10년물 금리 12/07 마감: 5.004%(토큰포스트·블록미디어) · 5.01%(247wallst) · 5.03%(트레이딩이코노믹스) · 5.038%(CNBC)로 출처마다 다르고 오르내림 방향도 달라 뺌",
+    "이더리움 24시간 등락률: −2.78%(토큰포스트 16시) · −1.47%(KuCoin)로 출처마다 달라 뺌",
+    "테슬라 등락률: −10.3%(아시아경제) · −10.36%(중기이코노미)로 반올림하면 달라서 '10%대'로만 씀",
+    "엔비디아 등락률 −5.2%(글로벌이코노믹) 값은 다른 두 곳(−5.72%)과 달라 쓰지 않음"
+  ],
+  "numbers": {
+    "checked": 8,
+    "not_found": [
+      "1.4"
+    ],
+    "evidence_chars": 156399
+  },
+  "brief": {
+    "date": "2026-12-08",
+    "overnight": [
+      "미국 증시: 나스닥 −1.5% · S&P500 −1.0% · 다우 −0.7%",
+      "테슬라 10%대 급락: 스페이스X와 합병 협상 결렬 공시",
+      "엔비디아 −5.7%: 내부통제 문제로 분기보고서 제출 연기",
+      "FOMC 회의 시작(8~9일), 금리 인상 경계에 기술주 약세",
+      "비트코인 약 $47,500 (−1.4%) · 이더리움 약 $1,450 (16시 기준)",
+      "달러/원 1,320.2원 (12/08 종가)"
+    ],
+    "schedule": [
+      {
+        "when": "12/08 (화) 22:30",
+        "what": "미국 10월 무역수지 발표",
+        "impact": 1,
+        "why": "작은 지표, 오늘 일정이라 넣음"
+      },
+      {
+        "when": "12/10 (목) 04:00",
+        "what": "미국 FOMC 금리 결정 (점도표 포함)",
+        "impact": 4,
+        "why": "과거 결정 날 미국 주식 변동 평소의 1.38배"
+      },
+      {
+        "when": "12/10 (목) 06시쯤",
+        "what": "브로드컴 실적 발표",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/10 (목) 22:30",
+        "what": "미국 11월 CPI 발표",
+        "impact": 4,
+        "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"
+      },
+      {
+        "when": "12/15 (화) 06시쯤",
+        "what": "오라클 실적 발표",
+        "impact": 2,
+        "why": "그 밖의 큰 기업 실적(재지 않음)"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 2,
+        "why": "PCE급 소비 지표로 봄(재지 않음)"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 실적 발표",
+        "impact": 3,
+        "why": "메모리 반도체 대형주 실적(재지 않음)"
+      }
+    ],
+    "sources": [
+      "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-067-5071901",
+      "https://view.asiae.co.kr/article/2026120806474105929",
+      "https://biz.heraldcorp.com/article/10962055",
+      "https://www.fnnews.com/news/202612081536550400",
+      "https://www.seoulfn.com/news/articleView.html?idxno=645263",
+      "https://www.tokenpost.kr/news/briefing/451352",
+      "https://www.blockchain.com/prices",
+      "https://www.bybit.com/en/price/ethereum/",
+      "https://www.bls.gov/schedule/news_release/cpi.htm"
+    ]
+  }
+}
