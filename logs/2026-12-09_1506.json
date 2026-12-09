@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-09",
+  "started_utc": "2026-12-09T06:04:23+00:00",
+  "seconds": 154.8,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 64,
+    "output_tokens": 13595,
+    "cache_creation_input_tokens": 62751,
+    "cache_read_input_tokens": 1127226,
+    "web_search_requests": 24,
+    "web_fetch_requests": 7,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 31,
+        "input_tokens": 64,
+        "output_tokens": 13595,
+        "cache_creation_input_tokens": 62751,
+        "cache_read_input_tokens": 1127226
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 64,
+      "output_tokens": 13595,
+      "cache_creation_input_tokens": 62751,
+      "cache_read_input_tokens": 1127226,
+      "web_search_requests": 24,
+      "web_fetch_requests": 7,
+      "iterations": 31,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 31,
+          "input_tokens": 64,
+          "output_tokens": 13595,
+          "cache_creation_input_tokens": 62751,
+          "cache_read_input_tokens": 1127226
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 154.8
+    }
+  ],
+  "queries": [
+    "US stocks close December 8 2026 S&P 500 Nasdaq Dow",
+    "BLS CPI release schedule November 2026 December",
+    "뉴욕마감 12월 8일 2026",
+    "달러 원 환율 마감 12월 8일 2026",
+    "FOMC December 8-9 2026 meeting",
+    "10-year Treasury yield December 8 2026",
+    "bitcoin price today ethereum December 9 2026",
+    "뉴욕채권 10년물 국채금리 12월 8일 마감",
+    "한국은행 금통위 2026년 12월",
+    "Broadcom fourth quarter fiscal 2026 earnings date",
+    "Micron fiscal first quarter 2027 earnings date",
+    "비트코인 이더리움 시세 12월 9일",
+    "10-year Treasury yield close Tuesday Fed meeting December 8 2026",
+    "Oracle earnings date December 2026",
+    "census advance monthly retail sales November 2026 release date",
+    "미 10년물 국채금리 8일 마감 5.0",
+    "연준 금리 인상 확률 FedWatch 12월 FOMC",
+    "뉴욕 금·채권·달러 12월 9일 10년물",
+    "Micron investor relations fiscal first quarter 2027 results December 17 conference call",
+    "SEC crypto December 8 2026",
+    "CoinMarketCap cryptocurrency prices charts market capitalizations",
+    "CoinGecko cryptocurrency prices by market cap",
+    "비트코인 시세 12월 9일 오후",
+    "SEC 가상자산 규칙 제안 12월 8일"
+  ],
+  "fetched": [
+    "https://www.bea.gov/news/schedule",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://www.census.gov/retail/release_schedule.html",
+    "https://www.coingecko.com/",
+    "https://coinmarketcap.com/",
+    "https://coinmarketcap.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [],
+  "errors": [],
+  "dropped": [
+    "미 10년물 금리: 4.996%(블록미디어) · 5.012%(뉴스1) · 5.026%(CNBC 장중), 방향도 하락·상승으로 갈림",
+    "비트코인 24h 등락률: +0.51%(코인마켓캡 11시) · +0.38%(토큰포스트) · −0.20%(쿠코인), 코인마켓캡 15시는 부호 확인 안 됨",
+    "이더리움 24h 등락률: −0.81% · −1.20% · −0.95% · 코인마켓캡 2.10%(부호 확인 안 됨)",
+    "정확한 시세: 비트코인 $47,023~$47,495 · 이더리움 $1,413~$1,429로 출처·시각마다 달라 달러대로만 적음",
+    "MS +2.92% · 필라델피아 반도체지수 −0.65%: 출처 하나뿐",
+    "달러 21개월래 최고 부근(수치 없음): 블록미디어 · 토큰포스트 두 곳이 말했으나 줄 수 제한으로 넣지 않음"
+  ],
+  "numbers": {
+    "checked": 6,
+    "not_found": [
+      "1,400"
+    ],
+    "evidence_chars": 199064
+  },
+  "brief": {
+    "date": "2026-12-09",
+    "overnight": [
+      "미국 증시: 나스닥 +0.84% · S&P500 +0.48% · 다우 +0.63%",
+      "소프트웨어 기술주 강세로 3대 지수 함께 반등함",
+      "비트코인 $47,000대 · 이더리움 $1,400대 (15시 기준)",
+      "달러/원 1,320.2원 (12/08 종가)",
+      "FOMC 결정 앞두고 시장은 25bp 인상 확률 95% 반영함",
+      "SEC, 증권사 코인 수탁 허용 규정안 제안함"
+    ],
+    "schedule": [
+      {
+        "when": "12/10 (목) 04:00",
+        "what": "미국 FOMC 금리 결정",
+        "impact": 4,
+        "why": "과거 결정 날 미국 주식 변동 평소의 1.38배"
+      },
+      {
+        "when": "12/10 (목) 06시쯤",
+        "what": "브로드컴 실적 발표",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/10 (목) 22:30",
+        "what": "미국 11월 CPI 발표",
+        "impact": 4,
+        "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"
+      },
+      {
+        "when": "12/15 (화) 06시쯤",
+        "what": "오라클 실적 발표",
+        "impact": 2,
+        "why": "그 밖의 큰 기업 실적(재지 않음)"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 1,
+        "why": "작은 지표로 분류"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 실적 발표",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 11월 PCE · 3분기 GDP 확정치",
+        "impact": 2,
+        "why": "과거 발표 날 움직임 평소와 비슷"
+      }
+    ],
+    "sources": [
+      "https://view.asiae.co.kr/article/2026120906132431182",
+      "https://m.news.nate.com/view/20261209n03308",
+      "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-8-2026-22571327.php",
+      "https://www.fnnews.com/news/202612081536550400",
+      "https://view.asiae.co.kr/article/2026120815411557797",
+      "https://coinmarketcap.com/",
+      "https://www.ittimes.com/news/articleView.html?idxno=88398",
+      "https://www.tokenpost.kr/news/economy/451341",
+      "https://m.news.nate.com/view/20261209n03180",
+      "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    ]
+  }
+}
