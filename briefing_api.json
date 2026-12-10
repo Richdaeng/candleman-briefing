@@ -1,26 +1,14 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "overnight": [
-    "미국 증시: 나스닥 +0.84% · S&P500 +0.48% · 다우 +0.63%",
-    "소프트웨어 기술주 강세로 3대 지수 함께 반등함",
-    "비트코인 $47,000대 · 이더리움 $1,400대 (15시 기준)",
-    "달러/원 1,320.2원 (12/08 종가)",
-    "FOMC 결정 앞두고 시장은 25bp 인상 확률 95% 반영함",
-    "SEC, 증권사 코인 수탁 허용 규정안 제안함"
+    "미국 증시: 나스닥 +0.2% · S&P500 보합 · 다우 보합",
+    "연준 기준금리 0.25%p 인상(4.00~4.25%), 내년 2회 추가 인상 시사",
+    "반도체지수 +3.3% · 마이크론 +11%, 장중 급락 뒤 막판 만회함",
+    "브로드컴 장 마감 뒤 실적 예상 상회, 시간외 상승",
+    "비트코인 약 $48,800 · 이더리움 약 $1,490 (16시 기준)",
+    "달러/원 1,321.2원 (12/10 종가) · 미 10년물 금리 하락, 5% 밑돎"
   ],
   "schedule": [
-    {
-      "when": "12/10 (목) 04:00",
-      "what": "미국 FOMC 금리 결정",
-      "impact": 4,
-      "why": "과거 결정 날 미국 주식 변동 평소의 1.38배"
-    },
-    {
-      "when": "12/10 (목) 06시쯤",
-      "what": "브로드컴 실적 발표",
-      "impact": 3,
-      "why": "반도체 대형주 실적(재지 않음)"
-    },
     {
       "when": "12/10 (목) 22:30",
       "what": "미국 11월 CPI 발표",
@@ -29,39 +17,51 @@
     },
     {
       "when": "12/15 (화) 06시쯤",
-      "what": "오라클 실적 발표",
+      "what": "오라클 실적 발표 (장 마감 뒤)",
       "impact": 2,
       "why": "그 밖의 큰 기업 실적(재지 않음)"
+    },
+    {
+      "when": "12/15 (화) 22:30",
+      "what": "미국 11월 PPI 발표",
+      "impact": 1,
+      "why": "작은 지표로 분류(재지 않음)"
     },
     {
       "when": "12/16 (수) 22:30",
       "what": "미국 11월 소매판매 발표",
       "impact": 1,
-      "why": "작은 지표로 분류"
+      "why": "작은 지표로 분류(재지 않음)"
     },
     {
       "when": "12/18 (금) 06시쯤",
-      "what": "마이크론 실적 발표",
+      "what": "마이크론 실적 발표 (장 마감 뒤)",
       "impact": 3,
       "why": "반도체 대형주 실적(재지 않음)"
     },
     {
-      "when": "12/23 (수) 22:30",
-      "what": "미국 11월 PCE · 3분기 GDP 확정치",
+      "when": "12/18 (금)",
+      "what": "일본은행 금리 결정",
       "impact": 2,
-      "why": "과거 발표 날 움직임 평소와 비슷"
+      "why": "금통위와 같은 급으로 분류(재지 않음)"
+    },
+    {
+      "when": "12/23 (수) 22:30",
+      "what": "미국 11월 PCE · 3분기 GDP 확정치 발표",
+      "impact": 2,
+      "why": "과거 발표 날 변동 평소와 비슷"
     }
   ],
   "sources": [
-    "https://view.asiae.co.kr/article/2026120906132431182",
-    "https://m.news.nate.com/view/20261209n03308",
-    "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-8-2026-22571327.php",
-    "https://www.fnnews.com/news/202612081536550400",
-    "https://view.asiae.co.kr/article/2026120815411557797",
-    "https://coinmarketcap.com/",
-    "https://www.ittimes.com/news/articleView.html?idxno=88398",
-    "https://www.tokenpost.kr/news/economy/451341",
-    "https://m.news.nate.com/view/20261209n03180",
-    "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-so",
+    "https://www.etoday.co.kr/news/view/2659057",
+    "https://m.news.nate.com/view/20261210n02917",
+    "https://www.dailian.co.kr/news/view/1725922/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-13%EC%9B%90-%EC%98%",
+    "https://www.g-enews.com/article/Economy/2026/12/20261210163349354bb91c46fcd_1",
+    "https://www.tokenpost.kr/news/briefing/452635",
+    "https://www.bls.gov/news.release/pdf/cpi.pdf",
+    "https://www.bea.gov/news/schedule",
+    "https://www.census.gov/retail/release_schedule.html"
   ]
 }
