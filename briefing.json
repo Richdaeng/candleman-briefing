@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "overnight": [
-    "미국 증시: 나스닥 +0.2% · S&P500 보합 · 다우 보합",
-    "연준 0.25%p 인상(4.00~4.25%) 만장일치 · 내년 2회 추가 인상 시사",
-    "반도체: 마이크론 +11%(자사주 매입 제한 해제) · 필라델피아 반도체지수 +3.3%",
-    "브로드컴 AI 매출 $22.3B(+245%) 시간외 상승 · 엔비디아 지연 10-Q 제출",
-    "비트코인 약 $49,700 (+4%) · 이더리움 약 $1,490 (+4%) · 양자컴 공포 완화",
-    "달러/원 1,319.9원 (12/09 종가) · 미 10년물 5% 하회(4.9%대)"
+    "미국 증시: 나스닥 −3.0% · S&P500 −2.9% · 다우 −3.1% 일제히 급락",
+    "미 11월 CPI 전년 대비 3.7% (근원 2.9%) · 전월 대비 −0.1% · 예상 부합",
+    "연준 12/10 새벽 0.25%p 인상(4.00~4.25%) · 내년 추가 인상 시사",
+    "AI 자금조달 우려: 엔스케일 데이터센터 공사 일시 중단에 엔비디아 등 약세",
+    "비트코인 약 $47,400 · 이더리움 약 $1,470 (24시간 하락)",
+    "달러/원 1,321.2원 (12/10 종가) · 미 10년물 4.9%대"
   ],
   "schedule": [
-    {"when": "12/10 (목)", "what": "한국 선물·옵션 동시 만기일(네 마녀의 날)", "impact": 1, "why": "재지 않음 · 만기일 일정이라 낮게"},
-    {"when": "12/10 (목) 22:30", "what": "미국 11월 소비자물가지수(CPI) 발표", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.4배"},
-    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 하원 통과, 상원 표결 남음)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
+    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 하원 통과, 상원 표결 앞둠)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
     {"when": "12/15 (화) 06시쯤", "what": "오라클(ORCL) 회계 2분기 실적 발표 (미 현지 12/14 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적"},
+    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
+    {"when": "12/17 (목) 22:15", "what": "유럽중앙은행(ECB) 금리 결정 (12/16~17 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://www.blockmedia.co.kr/archives/1177169",
-    "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-    "https://www.ddaily.co.kr/page/view/2026121006325179235",
-    "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "https://www.blockmedia.co.kr/archives/1177158",
-    "https://tokenpost.kr/news/briefing/452261",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=405330",
-    "https://m.news.nate.com/view/20261209n26123",
-    "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "https://www.ksl.com/article/news/business/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/51650990",
+    "https://bloomingbit.io/feed/news/126371",
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "https://www.tokenpost.kr/news/briefing/453014",
+    "https://etoday.co.kr/news/view/2659628",
+    "https://www.seoulfn.com/news/articleView.html?idxno=645497",
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+    "https://www.bls.gov/schedule/news_release/ppi.htm",
     "https://www.bea.gov/news/schedule"
   ]
 }
