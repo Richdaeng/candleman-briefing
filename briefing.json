@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "overnight": [
-    "미국 증시: 나스닥 −3.0% · S&P500 −2.9% · 다우 −3.1% 일제히 급락",
-    "미 11월 CPI 전년 대비 3.7% (근원 2.9%) · 전월 대비 −0.1% · 예상 부합",
-    "연준 12/10 새벽 0.25%p 인상(4.00~4.25%) · 내년 추가 인상 시사",
-    "AI 자금조달 우려: 엔스케일 데이터센터 공사 일시 중단에 엔비디아 등 약세",
-    "비트코인 약 $47,400 · 이더리움 약 $1,470 (24시간 하락)",
-    "달러/원 1,321.2원 (12/10 종가) · 미 10년물 4.9%대"
+    "미국 증시(12/11 마감): 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+    "반도체 반등 주도 · AI 클라우드주는 엔스케일 공사 중단 여파로 약세",
+    "국제유가 약 6% 급락, 4개월 만의 저점 (이란 긴장 완화 기대) · 항공주 강세",
+    "비트코인 약 $46,600 · 이더리움 약 $1,440 (24시간 각 −2% 안팎)",
+    "미 현물 비트코인 ETF 12/10 약 $41M 순유출 (3일 유입 뒤 첫 유출)",
+    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 약 4.9%"
   ],
   "schedule": [
-    {"when": "12/12 (토) 14시쯤", "what": "미 정부 임시예산 만료 시한 (미 현지 12/11 자정 · 하원 통과, 상원 표결 앞둠)", "impact": 2, "why": "재지 않음 · 정치 일정이라 낮게"},
     {"when": "12/15 (화) 06시쯤", "what": "오라클(ORCL) 회계 2분기 실적 발표 (미 현지 12/14 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적"},
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
+    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/17 (목) 22:15", "what": "유럽중앙은행(ECB) 금리 결정 (12/16~17 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://www.ksl.com/article/news/business/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/51650990",
-    "https://bloomingbit.io/feed/news/126371",
-    "https://www.bls.gov/news.release/cpi.nr0.htm",
-    "https://www.tokenpost.kr/news/briefing/453014",
-    "https://etoday.co.kr/news/view/2659628",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645497",
+    "https://www.news1.kr/world/usa-canada/6384612",
+    "https://www.newspim.com/news/view/20261212000011",
+    "https://www.blockmedia.co.kr/archives/1178266",
+    "https://www.tokenpost.kr/news/briefing/453566",
+    "https://www.blockmedia.co.kr/archives/1178258",
+    "https://view.asiae.co.kr/article/2026121116151673173",
+    "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-41-05m-net-outflow-on-dec-10-first-outflow-after-3-days-of-inflows",
     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-    "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
     "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "https://www.bea.gov/news/schedule"
+    "https://www.bea.gov/index.php/news/schedule/full"
   ]
 }
