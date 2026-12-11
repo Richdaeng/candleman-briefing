@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-11",
+  "started_utc": "2026-12-11T11:06:47+00:00",
+  "seconds": 180.1,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 56,
+    "output_tokens": 14252,
+    "cache_creation_input_tokens": 76541,
+    "cache_read_input_tokens": 984559,
+    "web_search_requests": 30,
+    "web_fetch_requests": 7,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 27,
+        "input_tokens": 56,
+        "output_tokens": 14252,
+        "cache_creation_input_tokens": 76541,
+        "cache_read_input_tokens": 984559
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 56,
+      "output_tokens": 14252,
+      "cache_creation_input_tokens": 76541,
+      "cache_read_input_tokens": 984559,
+      "web_search_requests": 30,
+      "web_fetch_requests": 7,
+      "iterations": 27,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 27,
+          "input_tokens": 56,
+          "output_tokens": 14252,
+          "cache_creation_input_tokens": 76541,
+          "cache_read_input_tokens": 984559
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 180.1
+    }
+  ],
+  "queries": [
+    "Employment Situation November 2026 release date",
+    "달러/원 환율 마감 12월 11일 2026",
+    "비트코인 이더리움 시세 12월 11일",
+    "뉴욕마감 12월 10일 2026",
+    "10-year Treasury yield December 10 2026",
+    "BLS CPI release schedule December 2026",
+    "한국은행 금통위 2027 1월 일정",
+    "Stocks close December 10 2026 S&P 500 Nasdaq Dow",
+    "뉴욕증시 마감 다우 나스닥 12월 11일",
+    "Micron earnings date December 2026",
+    "FedEx Nike earnings date December 2026",
+    "CoinMarketCap cryptocurrency prices by market cap",
+    "bls.gov schedule December 2026 Employment Situation CPI release",
+    "Fed raises rates December 9 2026 FOMC",
+    "CoinGecko cryptocurrency prices",
+    "10년물 국채금리 뉴욕마감 12월 10일",
+    "Treasury yields CPI November 2026 10-year yield close",
+    "비트코인 저녁 시세브리핑 12월 11일",
+    "November CPI 3.7% 2026",
+    "bitcoin price December 11 2026",
+    "census.gov advance monthly retail sales November 2026 release date",
+    "Nike second quarter fiscal 2027 results date December",
+    "비트코인 시세 12월 11일 오후 8시",
+    "US 10-year yield settles December 10 2026",
+    "FedEx earnings December 2026 date",
+    "[뉴욕 금·채권·달러] 12월 11일 10년물",
+    "Micron fiscal first quarter 2027 results conference call December 17",
+    "Bitcoin falls Friday December 11 2026 price ether",
+    "[시황] 비트코인 12월 11일 오후",
+    "비트코인 이더리움 시세 11일 저녁"
+  ],
+  "fetched": [
+    "https://www.bea.gov/news/schedule",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://coinmarketcap.com/",
+    "https://www.coingecko.com/",
+    "https://www.coingecko.com/",
+    "https://www.bls.gov/schedule/2026/12_sched.htm",
+    "https://www.census.gov/retail/release_schedule.html"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [],
+  "errors": [],
+  "dropped": [
+    "비트코인 정확한 가격 · 24시간 등락률: 출처마다 시각 · 값이 다름 (토큰포스트 15:59 $46,759 −4.18% · 코인데스크 $46,805 −3.04% · 뉴스핌 18:10 약 $46,500 −2%대)",
+    "이더리움 정확한 가격 · 24시간 등락률: 토큰포스트 $1,445.86 −2.80% · 코인데스크 $1,460.52 −0.87%로 다름",
+    "미 10년물 4.931%(뉴스1/파이낸셜뉴스): 장중 15:27 값이라 빼고, 마감 기사 값 4.923% · 4.917%(반올림 4.92%)만 씀",
+    "VIX 25.68 · 브로드컴 +2%: 출처 하나뿐이라 뺌",
+    "미국 현물 비트코인 ETF 순유출 4,082만 달러: 출처 하나뿐이라 뺌"
+  ],
+  "numbers": {
+    "checked": 12,
+    "not_found": [],
+    "evidence_chars": 220293
+  },
+  "brief": {
+    "date": "2026-12-11",
+    "overnight": [
+      "미국 증시: 나스닥 −3.0% · S&P500 −2.9% · 다우 −3.1% 급락",
+      "AI 데이터센터 자금 우려(엔스케일 건설 중단)에 기술 · 반도체주 약세",
+      "미국 11월 CPI 전년비 3.7% · 전월비 −0.1%, 물가 높은 수준 이어짐",
+      "연준 12/9 기준금리 0.25%p 인상(4.00~4.25%), 추가 긴축 우려 확산",
+      "비트코인 $46,000대 · 이더리움 $1,400대, 24시간 하락 (12/11 오후)",
+      "달러/원 1,327.7원 (12/11 종가) · 미 10년물 4.92%"
+    ],
+    "schedule": [
+      {
+        "when": "12/15 (화) 22:30",
+        "what": "미국 11월 생산자물가(PPI) 발표",
+        "impact": 2,
+        "why": "물가지표, PCE급으로 봄(재지 않음)"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 2,
+        "why": "주요 지표, PCE급으로 봄(재지 않음)"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 실적 발표 (장 마감 뒤)",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "나이키 실적 발표 (장 마감 뒤)",
+        "impact": 2,
+        "why": "그 밖의 큰 기업 실적(재지 않음)"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 11월 PCE(개인소득 · 지출) · 3분기 GDP 확정치",
+        "impact": 2,
+        "why": "PCE 날 움직임 평소와 큰 차이 없음"
+      }
+    ],
+    "sources": [
+      "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+      "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html",
+      "https://www.blockmedia.co.kr/archives/1177695",
+      "https://view.asiae.co.kr/article/2026121116151673173",
+      "https://www.dailian.co.kr/news/view/1726414/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-65%EC%9B%90-%EC%98%A4%EB%A5%B8-13277%EC%9B%90-2026",
+      "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "https://www.bea.gov/news/schedule",
+      "https://www.census.gov/retail/release_schedule.html",
+      "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+    ]
+  }
+}
