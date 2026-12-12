@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "overnight": [
-    "미국 증시(12/11 마감): 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
-    "반도체 반등 주도 · AI 클라우드주는 엔스케일 공사 중단 여파로 약세",
-    "국제유가 약 6% 급락, 4개월 만의 저점 (이란 긴장 완화 기대) · 항공주 강세",
-    "비트코인 약 $46,600 · 이더리움 약 $1,440 (24시간 각 −2% 안팎)",
-    "미 현물 비트코인 ETF 12/10 약 $41M 순유출 (3일 유입 뒤 첫 유출)",
-    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 약 4.9%"
+    "미국 증시 휴장 (주말) · 다음 개장 12/14 (월) 23:30",
+    "12/11 (금) 마감: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+    "12/11 반도체 반등 주도 · 브렌트유 약 6% 급락 (이란 긴장 완화 기대)",
+    "비트코인 약 $47,700 (+2%대) · 이더리움 약 $1,460 (+1%대) · 05시 기준",
+    "미 현물 비트코인 ETF 지난주 약 $570M 순유입 · 금요일은 순유출",
+    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 4.88%"
   ],
   "schedule": [
     {"when": "12/15 (화) 06시쯤", "what": "오라클(ORCL) 회계 2분기 실적 발표 (미 현지 12/14 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적"},
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
-    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
-    {"when": "12/17 (목) 22:15", "what": "유럽중앙은행(ECB) 금리 결정 (12/16~17 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
+    {"when": "12/16 (수)", "what": "G20 정상회의(미국 마이애미, 현지 12/14~15) 뒤 트럼프 · 시진핑 만찬 예정 (현지 12/15 밤)", "impact": 2, "why": "재지 않음 · 주요 외교 일정으로 2점"},
+    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 21:00 · 유럽중앙은행(ECB) 22:15 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://www.news1.kr/world/usa-canada/6384612",
-    "https://www.newspim.com/news/view/20261212000011",
-    "https://www.blockmedia.co.kr/archives/1178266",
-    "https://www.tokenpost.kr/news/briefing/453566",
-    "https://www.blockmedia.co.kr/archives/1178258",
+    "https://www.beaumontenterprise.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php",
+    "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+    "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-11-2026/",
     "https://view.asiae.co.kr/article/2026121116151673173",
-    "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-41-05m-net-outflow-on-dec-10-first-outflow-after-3-days-of-inflows",
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-    "https://www.bls.gov/schedule/news_release/ppi.htm",
+    "https://www.tokenpost.kr/news/briefing/454077",
+    "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+    "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
     "https://www.bea.gov/index.php/news/schedule/full"
   ]
 }
