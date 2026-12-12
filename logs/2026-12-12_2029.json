@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-12",
+  "started_utc": "2026-12-12T11:26:57+00:00",
+  "seconds": 135.1,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 46,
+    "output_tokens": 12933,
+    "cache_creation_input_tokens": 63432,
+    "cache_read_input_tokens": 677394,
+    "web_search_requests": 23,
+    "web_fetch_requests": 6,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 22,
+        "input_tokens": 46,
+        "output_tokens": 12933,
+        "cache_creation_input_tokens": 63432,
+        "cache_read_input_tokens": 677394
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 46,
+      "output_tokens": 12933,
+      "cache_creation_input_tokens": 63432,
+      "cache_read_input_tokens": 677394,
+      "web_search_requests": 23,
+      "web_fetch_requests": 6,
+      "iterations": 22,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 22,
+          "input_tokens": 46,
+          "output_tokens": 12933,
+          "cache_creation_input_tokens": 63432,
+          "cache_read_input_tokens": 677394
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 135.0
+    }
+  ],
+  "queries": [
+    "BLS release schedule December 2026 CPI employment situation",
+    "달러/원 환율 12월 11일 마감 종가",
+    "census retail sales release December 2026",
+    "비트코인 이더리움 시세 12월 12일",
+    "10-year Treasury yield December 11 2026",
+    "뉴욕증시 마감 2026년 12월 12일",
+    "stock market close December 11 2026 Dow S&P 500 Nasdaq",
+    "뉴욕마감 12월 11일 다우 나스닥 S&P500",
+    "Micron earnings date December 2026",
+    "뉴욕유가 11일 4개월 최저 마감",
+    "Micron fiscal first quarter 2027 earnings conference call December 17",
+    "한국은행 통화정책방향 결정회의 2026년 일정 12월",
+    "비트코인 이더리움 시세 저녁 12일",
+    "Broadcom stock jumps December 11 2026",
+    "FedEx Nike earnings date December 2026",
+    "미 국채 10년물 금리 11일 뉴욕 마감 4.88%",
+    "bitcoin price today ethereum",
+    "[저녁 시세브리핑] 비트코인 47,549달러",
+    "비트코인 4만7천달러 12일 저녁",
+    "Bitcoin price December 12 2026",
+    "비트코인 시세 12월 12일 오후 코인마켓캡",
+    "Ethereum price ETH December 12 2026 rebounds",
+    "이더리움 1460달러 12일"
+  ],
+  "fetched": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://www.bls.gov/schedule/",
+    "https://coinmarketcap.com/",
+    "https://www.coingecko.com/",
+    "https://www.census.gov/retail/release_schedule.html"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [],
+  "errors": [],
+  "dropped": [
+    "미 10년물 금리: 4.88%(Seeking Alpha · ETF Trends 같은 글) vs 4.895%(블록미디어) vs 4.887%(토큰포스트)로 서로 달라 뺌",
+    "비트코인 24시간 등락률: +1.99%(인베스팅 14:47) vs +1.70%(토큰포스트 15:59)로 달라 뺌",
+    "이더리움 가격 $1,461(토큰포스트 15:59): 같은 때의 두 번째 출처가 없어 뺌",
+    "WTI −5.8% $77.20 · 브렌트 −6.00% $84.77: 출처가 하나씩뿐이라 뺌",
+    "브로드컴 +8.7%: 마감 기준 출처가 하나뿐이라 뺌",
+    "미 비트코인 현물 ETF 순유출 1억9,720만 달러: 출처가 하나뿐이라 뺌"
+  ],
+  "numbers": {
+    "checked": 6,
+    "not_found": [],
+    "evidence_chars": 169969
+  },
+  "brief": {
+    "date": "2026-12-12",
+    "overnight": [
+      "미국 증시: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+      "반도체 반등: 필라델피아 반도체지수 +4.2%, 전날 AI주 급락 뒤 저가 매수",
+      "에너지주 급락에 다우 하락함 · 중동 긴장 완화 기대에 유가 약 4개월 만에 최저",
+      "주간으로는 3대 지수 모두 하락, 다우 · S&P500은 2주 연속 내림",
+      "비트코인 약 $47,500 · 이더리움 상승 (12일 오후 기준)",
+      "달러/원 1,327.7원 (12/11 종가) · 미 10년물 금리 하락"
+    ],
+    "schedule": [
+      {
+        "when": "12/15 (화) 22:30",
+        "what": "미국 11월 생산자물가(PPI) 발표",
+        "impact": 1,
+        "why": "표에 없는 지표라 작은 지표로 매김"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 2,
+        "why": "PCE 같은 소비 지표 기준, 평소 수준"
+      },
+      {
+        "when": "12/17 (목) 22:30",
+        "what": "미국 11월 수출입물가 발표",
+        "impact": 1,
+        "why": "작은 지표"
+      },
+      {
+        "when": "12/18 (금) 06:30",
+        "what": "마이크론 회계 1분기 실적 컨퍼런스콜",
+        "impact": 3,
+        "why": "반도체 대형주 실적 (재지 않음)"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 11월 PCE(개인소득 · 지출) · 3분기 GDP 확정치",
+        "impact": 2,
+        "why": "발표 날 변동 평소와 뚜렷한 차이 없음"
+      }
+    ],
+    "sources": [
+      "https://www.hankyung.com/article/2026121255377",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+      "https://view.asiae.co.kr/article/2026121116151673173",
+      "http://www.dailypop.kr/news/articleView.html?idxno=105719",
+      "https://www.tokenpost.kr/news/briefing/453884",
+      "https://kr.investing.com/news/cryptocurrency-news/article-2208339",
+      "https://www.bls.gov/schedule/",
+      "https://www.census.gov/retail/release_schedule.html",
+      "https://www.bea.gov/news/schedule",
+      "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
+    ]
+  }
+}

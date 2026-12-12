@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "overnight": [
-    "미국 증시: 나스닥 −3.0% · S&P500 −2.9% · 다우 −3.1% 급락",
-    "AI 데이터센터 자금 우려(엔스케일 건설 중단)에 기술 · 반도체주 약세",
-    "미국 11월 CPI 전년비 3.7% · 전월비 −0.1%, 물가 높은 수준 이어짐",
-    "연준 12/9 기준금리 0.25%p 인상(4.00~4.25%), 추가 긴축 우려 확산",
-    "비트코인 $46,000대 · 이더리움 $1,400대, 24시간 하락 (12/11 오후)",
-    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 4.92%"
+    "미국 증시: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+    "반도체 반등: 필라델피아 반도체지수 +4.2%, 전날 AI주 급락 뒤 저가 매수",
+    "에너지주 급락에 다우 하락함 · 중동 긴장 완화 기대에 유가 약 4개월 만에 최저",
+    "주간으로는 3대 지수 모두 하락, 다우 · S&P500은 2주 연속 내림",
+    "비트코인 약 $47,500 · 이더리움 상승 (12일 오후 기준)",
+    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 금리 하락"
   ],
   "schedule": [
     {
       "when": "12/15 (화) 22:30",
       "what": "미국 11월 생산자물가(PPI) 발표",
-      "impact": 2,
-      "why": "물가지표, PCE급으로 봄(재지 않음)"
+      "impact": 1,
+      "why": "표에 없는 지표라 작은 지표로 매김"
     },
     {
       "when": "12/16 (수) 22:30",
       "what": "미국 11월 소매판매 발표",
       "impact": 2,
-      "why": "주요 지표, PCE급으로 봄(재지 않음)"
+      "why": "PCE 같은 소비 지표 기준, 평소 수준"
     },
     {
-      "when": "12/18 (금) 06시쯤",
-      "what": "마이크론 실적 발표 (장 마감 뒤)",
+      "when": "12/17 (목) 22:30",
+      "what": "미국 11월 수출입물가 발표",
+      "impact": 1,
+      "why": "작은 지표"
+    },
+    {
+      "when": "12/18 (금) 06:30",
+      "what": "마이크론 회계 1분기 실적 컨퍼런스콜",
       "impact": 3,
-      "why": "반도체 대형주 실적(재지 않음)"
-    },
-    {
-      "when": "12/18 (금) 06시쯤",
-      "what": "나이키 실적 발표 (장 마감 뒤)",
-      "impact": 2,
-      "why": "그 밖의 큰 기업 실적(재지 않음)"
+      "why": "반도체 대형주 실적 (재지 않음)"
     },
     {
       "when": "12/23 (수) 22:30",
       "what": "미국 11월 PCE(개인소득 · 지출) · 3분기 GDP 확정치",
       "impact": 2,
-      "why": "PCE 날 움직임 평소와 큰 차이 없음"
+      "why": "발표 날 변동 평소와 뚜렷한 차이 없음"
     }
   ],
   "sources": [
-    "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
-    "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html",
-    "https://www.blockmedia.co.kr/archives/1177695",
+    "https://www.hankyung.com/article/2026121255377",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
     "https://view.asiae.co.kr/article/2026121116151673173",
-    "https://www.dailian.co.kr/news/view/1726414/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-65%EC%9B%90-%EC%98%A4%EB%A5%B8-13277%EC%9B%90-2026",
-    "https://www.bls.gov/schedule/2026/12_sched.htm",
-    "https://www.bea.gov/news/schedule",
+    "http://www.dailypop.kr/news/articleView.html?idxno=105719",
+    "https://www.tokenpost.kr/news/briefing/453884",
+    "https://kr.investing.com/news/cryptocurrency-news/article-2208339",
+    "https://www.bls.gov/schedule/",
     "https://www.census.gov/retail/release_schedule.html",
-    "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+    "https://www.bea.gov/news/schedule",
+    "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
   ]
 }
