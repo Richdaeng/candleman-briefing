@@ -1,55 +1,61 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "overnight": [
-    "미국 증시: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
-    "반도체 반등: 필라델피아 반도체지수 +4.2%, 전날 AI주 급락 뒤 저가 매수",
-    "에너지주 급락에 다우 하락함 · 중동 긴장 완화 기대에 유가 약 4개월 만에 최저",
-    "주간으로는 3대 지수 모두 하락, 다우 · S&P500은 2주 연속 내림",
-    "비트코인 약 $47,500 · 이더리움 상승 (12일 오후 기준)",
-    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 금리 하락"
+    "미국 증시 휴장 (주말) · 마지막 거래일 12/11(금)",
+    "12/11 마감: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+    "전날 급락 뒤 저가 매수 · 유가 하락에 마이크론 · 메타 등 기술주 반등",
+    "비트코인 $48,000대 · 이더리움 $1,400대 후반, 24시간 상승",
+    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 금리 하락",
+    "트럼프 임시예산안 서명, 연방정부 셧다운 피함 (내년 3월까지)"
   ],
   "schedule": [
     {
-      "when": "12/15 (화) 22:30",
-      "what": "미국 11월 생산자물가(PPI) 발표",
-      "impact": 1,
-      "why": "표에 없는 지표라 작은 지표로 매김"
-    },
-    {
       "when": "12/16 (수) 22:30",
-      "what": "미국 11월 소매판매 발표",
+      "what": "미국 11월 소매판매",
       "impact": 2,
-      "why": "PCE 같은 소비 지표 기준, 평소 수준"
-    },
-    {
-      "when": "12/17 (목) 22:30",
-      "what": "미국 11월 수출입물가 발표",
-      "impact": 1,
-      "why": "작은 지표"
+      "why": "PCE와 비슷한 소비 지표로 봄"
     },
     {
       "when": "12/18 (금) 06:30",
       "what": "마이크론 회계 1분기 실적 컨퍼런스콜",
       "impact": 3,
-      "why": "반도체 대형주 실적 (재지 않음)"
+      "why": "반도체 대형주 실적(재지 않음)"
+    },
+    {
+      "when": "12/18 (금) 22:30",
+      "what": "미국 3분기 국제수지",
+      "impact": 1,
+      "why": "작은 지표"
+    },
+    {
+      "when": "12/18 (금)",
+      "what": "일본은행 금리 결정 (12/17~18 회의)",
+      "impact": 2,
+      "why": "금통위와 비슷한 해외 중앙은행 회의"
     },
     {
       "when": "12/23 (수) 22:30",
-      "what": "미국 11월 PCE(개인소득 · 지출) · 3분기 GDP 확정치",
+      "what": "미국 11월 PCE (개인소득 · 지출)",
       "impact": 2,
-      "why": "발표 날 변동 평소와 뚜렷한 차이 없음"
+      "why": "그날 변동 평소와 뚜렷한 차이 없음"
+    },
+    {
+      "when": "12/23 (수) 22:30",
+      "what": "미국 3분기 GDP 확정치",
+      "impact": 1,
+      "why": "속보치보다 영향 작은 확정치"
     }
   ],
   "sources": [
     "https://www.hankyung.com/article/2026121255377",
-    "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+    "https://www.news1.kr/world/usa-canada/6384612",
     "https://view.asiae.co.kr/article/2026121116151673173",
-    "http://www.dailypop.kr/news/articleView.html?idxno=105719",
-    "https://www.tokenpost.kr/news/briefing/453884",
-    "https://kr.investing.com/news/cryptocurrency-news/article-2208339",
-    "https://www.bls.gov/schedule/",
-    "https://www.census.gov/retail/release_schedule.html",
+    "https://chaovietnam.co.kr/197032/",
+    "https://www.tokenpost.kr/news/briefing/454209",
+    "https://kr.investing.com/news/cryptocurrency-news/article-2208517",
+    "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+    "https://www.fnnews.com/news/202612130655025552",
     "https://www.bea.gov/news/schedule",
-    "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
+    "https://www.census.gov/retail/release_schedule.html"
   ]
 }

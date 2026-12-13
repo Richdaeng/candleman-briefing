@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-13",
+  "started_utc": "2026-12-13T09:16:11+00:00",
+  "seconds": 150.5,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 50,
+    "output_tokens": 13983,
+    "cache_creation_input_tokens": 59213,
+    "cache_read_input_tokens": 712372,
+    "web_search_requests": 27,
+    "web_fetch_requests": 4,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 24,
+        "input_tokens": 50,
+        "output_tokens": 13983,
+        "cache_creation_input_tokens": 59213,
+        "cache_read_input_tokens": 712372
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 50,
+      "output_tokens": 13983,
+      "cache_creation_input_tokens": 59213,
+      "cache_read_input_tokens": 712372,
+      "web_search_requests": 27,
+      "web_fetch_requests": 4,
+      "iterations": 24,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 24,
+          "input_tokens": 50,
+          "output_tokens": 13983,
+          "cache_creation_input_tokens": 59213,
+          "cache_read_input_tokens": 712372
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 150.4
+    }
+  ],
+  "queries": [
+    "November 2026 CPI release date December",
+    "Census retail sales November 2026 release date",
+    "ethereum price December 13 2026",
+    "BLS release schedule December 2026 CPI employment situation",
+    "Wall Street close December 11 2026 stocks",
+    "Micron fiscal first quarter 2027 earnings date December 2026",
+    "crypto market news December 12 2026",
+    "bitcoin price today December 13 2026",
+    "November 2026 jobs report release date",
+    "Micron Technology to host fiscal first quarter 2027 financial results conference call",
+    "10-year Treasury yield Friday December 11 2026 close",
+    "비트코인 12월 13일 시세",
+    "FedEx Nike earnings date December 2026",
+    "Fed December 2026 meeting decision rate",
+    "[뉴욕마감] 12월 11일",
+    "한국은행 금통위 2026년 12월 통화정책방향 회의 일정",
+    "달러/원 환율 12월 11일 마감 서울외환시장",
+    "Bank of Japan monetary policy meeting December 2026 schedule",
+    "BoE ECB BOJ rate decision December 2026 date",
+    "Trump signs stopgap funding bill shutdown averted December 2026",
+    "미국 임시예산안 서명 셧다운 회피 12월",
+    "Micron investors.micron.com first quarter fiscal 2027 results December 17 2026 conference call",
+    "마이크론 실적 발표 12월 17일 2026",
+    "bitcoin ether price Sunday December 13",
+    "코인 시황 12월 13일 저녁 비트코인 이더리움",
+    "비트코인 이더리움 시세 13일 오후",
+    "미 국채 10년물 금리 11일 뉴욕 마감 4.88%"
+  ],
+  "fetched": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://www.coingecko.com/",
+    "https://coinmarketcap.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [],
+  "errors": [],
+  "dropped": [
+    "비트코인 시세 · 24시간 등락: $48,268.94 (+1.49%, 토큰포스트 16:00) vs $48,632 (+2.5%, 코인게코 16:59 KST)",
+    "이더리움 시세 · 24시간 등락: $1,482.96 (+1.48%, 토큰포스트) vs $1,489.17 (+1.85%, 인베스팅) vs 약 $1,492 (+2.3%)",
+    "미 10년물 12/11 마감: 4.88% (Advisor Perspectives 재게재) vs 4.895% (블록미디어)",
+    "필라델피아 반도체지수 +4.24% · 마이크론 +6.62%: 한경 한 곳만 확인"
+  ],
+  "numbers": {
+    "checked": 6,
+    "not_found": [
+      "0.3",
+      "0.3",
+      "48,000",
+      "1,400"
+    ],
+    "evidence_chars": 133608
+  },
+  "brief": {
+    "date": "2026-12-13",
+    "overnight": [
+      "미국 증시 휴장 (주말) · 마지막 거래일 12/11(금)",
+      "12/11 마감: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
+      "전날 급락 뒤 저가 매수 · 유가 하락에 마이크론 · 메타 등 기술주 반등",
+      "비트코인 $48,000대 · 이더리움 $1,400대 후반, 24시간 상승",
+      "달러/원 1,327.7원 (12/11 종가) · 미 10년물 금리 하락",
+      "트럼프 임시예산안 서명, 연방정부 셧다운 피함 (내년 3월까지)"
+    ],
+    "schedule": [
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매",
+        "impact": 2,
+        "why": "PCE와 비슷한 소비 지표로 봄"
+      },
+      {
+        "when": "12/18 (금) 06:30",
+        "what": "마이크론 회계 1분기 실적 컨퍼런스콜",
+        "impact": 3,
+        "why": "반도체 대형주 실적(재지 않음)"
+      },
+      {
+        "when": "12/18 (금) 22:30",
+        "what": "미국 3분기 국제수지",
+        "impact": 1,
+        "why": "작은 지표"
+      },
+      {
+        "when": "12/18 (금)",
+        "what": "일본은행 금리 결정 (12/17~18 회의)",
+        "impact": 2,
+        "why": "금통위와 비슷한 해외 중앙은행 회의"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 11월 PCE (개인소득 · 지출)",
+        "impact": 2,
+        "why": "그날 변동 평소와 뚜렷한 차이 없음"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 3분기 GDP 확정치",
+        "impact": 1,
+        "why": "속보치보다 영향 작은 확정치"
+      }
+    ],
+    "sources": [
+      "https://www.hankyung.com/article/2026121255377",
+      "https://www.news1.kr/world/usa-canada/6384612",
+      "https://view.asiae.co.kr/article/2026121116151673173",
+      "https://chaovietnam.co.kr/197032/",
+      "https://www.tokenpost.kr/news/briefing/454209",
+      "https://kr.investing.com/news/cryptocurrency-news/article-2208517",
+      "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "https://www.fnnews.com/news/202612130655025552",
+      "https://www.bea.gov/news/schedule",
+      "https://www.census.gov/retail/release_schedule.html"
+    ]
+  }
+}
