@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "overnight": [
-    "미국 증시 휴장 (주말) · 다음 개장 12/14 (월) 23:30",
-    "12/11 (금) 마감: 나스닥 +1.1% · S&P500 +0.3% · 다우 −0.3%",
-    "12/11 반도체 반등 주도 · 브렌트유 약 6% 급락 (이란 긴장 완화 기대)",
-    "비트코인 약 $47,700 (+2%대) · 이더리움 약 $1,460 (+1%대) · 05시 기준",
-    "미 현물 비트코인 ETF 지난주 약 $570M 순유입 · 금요일은 순유출",
-    "달러/원 1,327.7원 (12/11 종가) · 미 10년물 4.88%"
+    "미국 증시 휴장 (주말) · 정규장 12/14(월) 23:30 개장",
+    "비트코인 약 $47,900 · 이더리움 약 $1,475 (24시간 ±1% 안쪽 · 05시경)",
+    "달러/원 1,327.7원 (12/11 종가)",
+    "G20 마이애미 현지 12/14~15 · 시진핑 방미 · 12/15 저녁 트럼프와 만찬 예정",
+    "코인 시장 양자컴퓨터 우려 여전 · 공포탐욕지수 극단적 공포 구간"
   ],
   "schedule": [
     {"when": "12/15 (화) 06시쯤", "what": "오라클(ORCL) 회계 2분기 실적 발표 (미 현지 12/14 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적"},
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
-    {"when": "12/16 (수)", "what": "G20 정상회의(미국 마이애미, 현지 12/14~15) 뒤 트럼프 · 시진핑 만찬 예정 (현지 12/15 밤)", "impact": 2, "why": "재지 않음 · 주요 외교 일정으로 2점"},
+    {"when": "12/16 (수)", "what": "트럼프 · 시진핑 만찬 (마이애미 G20 정상회의, 미 현지 12/15 저녁)", "impact": 2, "why": "재지 않음 · 주요 외교 일정으로 2점"},
     {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 21:00 · 유럽중앙은행(ECB) 22:15 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://www.beaumontenterprise.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php",
-    "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-    "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-11-2026/",
     "https://view.asiae.co.kr/article/2026121116151673173",
-    "https://www.tokenpost.kr/news/briefing/454077",
-    "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-    "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-    "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-    "https://www.bea.gov/index.php/news/schedule/full"
+    "https://www.seoulfn.com/news/articleView.html?idxno=645591",
+    "https://www.tokenpost.kr/news/briefing/454363",
+    "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-13-december",
+    "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
+    "https://www.aninews.in/news/world/us/chinese-president-xi-jinping-arrives-in-miami-for-21st-g20-summit-set-to-hold-dinner-meeting-with-trump20261213230456/",
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "https://www.bls.gov/schedule/news_release/ppi.htm",
+    "https://www.bea.gov/news/schedule/full",
+    "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
   ]
 }
