@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-14",
+  "started_utc": "2026-12-14T09:40:07+00:00",
+  "seconds": 158.5,
+  "code": 0,
+  "model": "claude-opus-5-5",
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "caps": {
+    "max_searches_per_request": 30,
+    "max_fetches_per_request": 15,
+    "max_requests": 8,
+    "max_total_searches": 70,
+    "max_usd": 3.0
+  },
+  "totals": {
+    "input_tokens": 48,
+    "output_tokens": 14489,
+    "cache_creation_input_tokens": 60652,
+    "cache_read_input_tokens": 627877,
+    "web_search_requests": 26,
+    "web_fetch_requests": 8,
+    "requests": 1,
+    "iteration_tokens": {
+      "message": {
+        "n": 23,
+        "input_tokens": 48,
+        "output_tokens": 14489,
+        "cache_creation_input_tokens": 60652,
+        "cache_read_input_tokens": 627877
+      }
+    }
+  },
+  "requests": [
+    {
+      "input_tokens": 48,
+      "output_tokens": 14489,
+      "cache_creation_input_tokens": 60652,
+      "cache_read_input_tokens": 627877,
+      "web_search_requests": 26,
+      "web_fetch_requests": 8,
+      "iterations": 23,
+      "fallback_ran": false,
+      "iteration_tokens": {
+        "message": {
+          "n": 23,
+          "input_tokens": 48,
+          "output_tokens": 14489,
+          "cache_creation_input_tokens": 60652,
+          "cache_read_input_tokens": 627877
+        }
+      },
+      "step": "research",
+      "stop": "end_turn",
+      "model": "claude-opus-5-5",
+      "sec": 158.5
+    }
+  ],
+  "queries": [
+    "FOMC December 8-9 2026 rate decision",
+    "census retail sales November 2026 release date",
+    "[뉴욕마감] 12월 11일 다우 나스닥",
+    "비트코인 시세 12월 14일",
+    "달러/원 환율 마감 12월 14일",
+    "Micron earnings date December 2026",
+    "bitcoin price today December 14 2026",
+    "BLS release schedule December 2026 CPI employment situation",
+    "Wall Street close December 11 2026 Dow S&P 500 Nasdaq Broadcom",
+    "미 10년물 국채금리 12월 11일 마감",
+    "CoinMarketCap cryptocurrency prices charts market capitalizations",
+    "Fed raises rates December 9 2026 25 basis points",
+    "이더리움 시세 12월 14일 오후",
+    "CoinGecko cryptocurrency prices by market cap",
+    "원·달러 환율 14일 주간거래 종가",
+    "뉴욕증시 11일 마감 S&P500 다우 브로드컴",
+    "이더리움 시세 14일 저녁",
+    "ethereum price ETH USD now",
+    "ECB monetary policy meeting 17 December 2026",
+    "Micron fiscal first quarter 2027 results conference call December 17",
+    "PPI November 2026 release date BLS",
+    "US government shutdown averted December 2026",
+    "이번주 일본은행 영국 영란은행 ECB 금리 결정 12월",
+    "코인 뉴스 12월 14일 SEC 규제",
+    "Bank of Japan monetary policy meeting December 2026 schedule",
+    "미국 셧다운 회피 예산안 서명 12월 13일"
+  ],
+  "fetched": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://www.census.gov/retail/release_schedule.html",
+    "https://blsmon1.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://www.coingecko.com/",
+    "https://coinmarketcap.com/",
+    "https://coinmarketcap.com/coins/",
+    "https://www.coingecko.com/"
+  ],
+  "tool_errors": [
+    "web_fetch_tool_result:url_not_allowed",
+    "web_fetch_tool_result:url_not_in_prior_context",
+    "web_fetch_tool_result:url_not_in_prior_context"
+  ],
+  "repaired_because": [],
+  "warnings": [
+    "검색 · 가져오기 결과에 없던 출처 1개를 뺌: https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-firs"
+  ],
+  "errors": [],
+  "dropped": [
+    "비트코인 24시간 등락률: CoinGecko 3.7% · CoinMarketCap 2.92%로 서로 달라 뺌 (12/14 18:41 KST, 두 곳 모두 하락)",
+    "이더리움 가격: 같은 시각 확인된 곳이 CoinMarketCap $1,462.15 하나뿐 (토큰포스트 15:59 $1,481) — 뺌",
+    "미 10년물 금리: 지난밤 미국 장 없음, 12/11 마감 기사가 어제보다 오래돼 뺌",
+    "영란은행 금리 결정 12/17: 공식 일정 페이지로 날짜 · 시각을 확인하지 못해 일정에서 뺌"
+  ],
+  "numbers": {
+    "checked": 4,
+    "not_found": [
+      "46,840"
+    ],
+    "evidence_chars": 211693
+  },
+  "brief": {
+    "date": "2026-12-14",
+    "overnight": [
+      "미국 증시 휴장 (주말) · 마지막 거래일 12/11(금)",
+      "비트코인 $46,840 (24시간 하락)",
+      "달러/원 1,322.3원 (12/14 종가) · 전 거래일보다 5.4원 내림",
+      "트럼프, 임시예산안 서명 · 셧다운 피함, 2027/3/19까지 예산",
+      "이번 주 ECB · 영란은행(17일) · 일본은행(18일) 금리 결정 예정"
+    ],
+    "schedule": [
+      {
+        "when": "12/15 (화) 22:30",
+        "what": "미국 11월 생산자물가(PPI) 발표",
+        "impact": 1,
+        "why": "작은 물가지표, CPI보다 영향 작음"
+      },
+      {
+        "when": "12/16 (수) 22:30",
+        "what": "미국 11월 소매판매 발표",
+        "impact": 2,
+        "why": "PCE급 소비지표, 그날 변동 평소 수준"
+      },
+      {
+        "when": "12/17 (목) 22:15",
+        "what": "ECB 금리 결정",
+        "impact": 2,
+        "why": "금통위급 해외 중앙은행 결정"
+      },
+      {
+        "when": "12/18 (금) 06시쯤",
+        "what": "마이크론 회계 1분기 실적 (장 마감 뒤)",
+        "impact": 3,
+        "why": "반도체 대형주 실적 (재지 않음)"
+      },
+      {
+        "when": "12/18 (금)",
+        "what": "일본은행 금리 결정 (12/17~18 회의)",
+        "impact": 2,
+        "why": "금통위급 해외 중앙은행 결정"
+      },
+      {
+        "when": "12/23 (수) 22:30",
+        "what": "미국 11월 PCE · 3분기 GDP 확정치 발표",
+        "impact": 2,
+        "why": "PCE · GDP, 그날 변동 평소 수준"
+      }
+    ],
+    "sources": [
+      "https://www.coingecko.com/",
+      "https://coinmarketcap.com/coins/",
+      "https://www.seoulfn.com/news/articleView.html?idxno=645755",
+      "https://www.dailian.co.kr/news/view/1727156/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-54%EC%9B%90-%EB%82%",
+      "https://www.etoday.co.kr/news/view/2660130",
+      "https://www.bls.gov/ppi/",
+      "https://www.census.gov/retail/release_schedule.html",
+      "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "https://www.bea.gov/news/schedule"
+    ]
+  }
+}
