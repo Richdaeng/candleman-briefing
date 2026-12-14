@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "overnight": [
-    "미국 증시 휴장 (주말) · 정규장 12/14(월) 23:30 개장",
-    "비트코인 약 $47,900 · 이더리움 약 $1,475 (24시간 ±1% 안쪽 · 05시경)",
-    "달러/원 1,327.7원 (12/11 종가)",
-    "G20 마이애미 현지 12/14~15 · 시진핑 방미 · 12/15 저녁 트럼프와 만찬 예정",
-    "코인 시장 양자컴퓨터 우려 여전 · 공포탐욕지수 극단적 공포 구간"
+    "미국 증시: 나스닥 −1.18% · S&P500 −1.15% · 다우 −1.01% (12/14 마감)",
+    "은행주 약세: JP모건 약 −3% · 금융권 사이버 공격 우려",
+    "반도체 약세: 필라델피아 반도체지수 3% 넘게 하락 · AI 투자 불안",
+    "오라클 실적 상회: 매출 $22.1B (+38%) · 조정 EPS $2.04 · 직후 시간외 약 4% 상승",
+    "05시경 비트코인 약 $46,800 (24시간 −2%대) · 이더리움 약 $1,450 (24시간 하락)",
+    "달러/원 1,322.3원 (12/14 종가) · 미 10년물 약 4.9%"
   ],
   "schedule": [
-    {"when": "12/15 (화) 06시쯤", "what": "오라클(ORCL) 회계 2분기 실적 발표 (미 현지 12/14 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적"},
     {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
     {"when": "12/16 (수)", "what": "트럼프 · 시진핑 만찬 (마이애미 G20 정상회의, 미 현지 12/15 저녁)", "impact": 2, "why": "재지 않음 · 주요 외교 일정으로 2점"},
+    {"when": "12/16 (수) 22:30", "what": "미국 11월 소매판매 발표", "impact": 1, "why": "재지 않음 · 표에 없어 낮은 쪽 1점"},
     {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 21:00 · 유럽중앙은행(ECB) 22:15 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://view.asiae.co.kr/article/2026121116151673173",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645591",
-    "https://www.tokenpost.kr/news/briefing/454363",
-    "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-13-december",
-    "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
-    "https://www.aninews.in/news/world/us/chinese-president-xi-jinping-arrives-in-miami-for-21st-g20-summit-set-to-hold-dinner-meeting-with-trump20261213230456/",
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as",
+    "https://www.newspim.com/news/view/20261215000016",
+    "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+    "https://www.tokenpost.kr/news/briefing/455054",
+    "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+    "https://www.seoulfn.com/news/articleView.html?idxno=645755",
+    "https://m.news.nate.com/view/20261215n02033",
     "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "https://www.bea.gov/news/schedule/full",
-    "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+    "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
   ]
 }
