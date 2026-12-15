@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "overnight": [
-    "미국 증시: 나스닥 −1.18% · S&P500 −1.15% · 다우 −1.01% (12/14 마감)",
-    "은행주 약세: JP모건 약 −3% · 금융권 사이버 공격 우려",
-    "반도체 약세: 필라델피아 반도체지수 3% 넘게 하락 · AI 투자 불안",
-    "오라클 실적 상회: 매출 $22.1B (+38%) · 조정 EPS $2.04 · 직후 시간외 약 4% 상승",
-    "05시경 비트코인 약 $46,800 (24시간 −2%대) · 이더리움 약 $1,450 (24시간 하락)",
-    "달러/원 1,322.3원 (12/14 종가) · 미 10년물 약 4.9%"
+    "미국 증시: 나스닥 −0.87% · S&P500 −1.30% · 다우 −1.62% (12/15 마감)",
+    "엔비디아 연중 최저 · 다우 올해 상승분 반납 · 오라클 약 +10%",
+    "11월 PPI 전월비 −0.1% · 근원 +0.4% (근원은 예상 웃돎)",
+    "윌리엄스 뉴욕 연은 총재: 내년 추가 긴축 적절 · 물가 2% 복귀 2029년",
+    "05시경 비트코인 약 $45,500 · 이더리움 약 $1,400 · 둘 다 하루 전보다 하락",
+    "달러/원 1,344.4원 (12/15 종가) · 미 10년물 4.83%"
   ],
   "schedule": [
-    {"when": "12/15 (화) 22:30", "what": "미국 11월 생산자물가지수(PPI) 발표", "impact": 2, "why": "재지 않음 · 물가 지표 중 낮은 쪽(PCE급)"},
     {"when": "12/16 (수)", "what": "트럼프 · 시진핑 만찬 (마이애미 G20 정상회의, 미 현지 12/15 저녁)", "impact": 2, "why": "재지 않음 · 주요 외교 일정으로 2점"},
     {"when": "12/16 (수) 22:30", "what": "미국 11월 소매판매 발표", "impact": 1, "why": "재지 않음 · 표에 없어 낮은 쪽 1점"},
-    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 21:00 · 유럽중앙은행(ECB) 22:15 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
+    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
+    {"when": "12/17 (목) 22:15", "what": "유럽중앙은행(ECB) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
     {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"}
   ],
   "sources": [
-    "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
-    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as",
-    "https://www.newspim.com/news/view/20261215000016",
-    "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
-    "https://www.tokenpost.kr/news/briefing/455054",
-    "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645755",
-    "https://m.news.nate.com/view/20261215n02033",
-    "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
+    "https://www.blockmedia.co.kr/archives/1179565",
+    "https://www.news1.kr/world/international-economy/6388123",
+    "https://www.news1.kr/finance/market-exr/6387707",
+    "https://www.blockmedia.co.kr/archives/1179577",
+    "https://www.news1.kr/world/international-economy/6388113",
+    "https://www.tokenpost.kr/news/briefing/455885",
+    "https://www.newspim.com/news/view/20261216000041",
+    "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls",
+    "https://www.nasdaq.com/press-release/micron-technology-report-fiscal-first-quarter-results-december-17-2026-2026-11-19",
+    "https://www.bea.gov/news/schedule"
   ]
 }
