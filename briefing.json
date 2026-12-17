@@ -1,32 +1,29 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "overnight": [
-    "미국 증시: 나스닥 +1.5% · S&P500 +1.2% · 다우 +0.4% (12/16 마감)",
-    "반도체 급등: 필라델피아 반도체지수 약 +6% · 애플-마이크론 85억달러 계약",
-    "11월 미국 소매판매 전월비 보합 · 시장 반영 1월 연준 인상 확률 약 82%",
-    "비트코인 $43,000대 · 이더리움 $1,300대 · 둘 다 하루 전보다 하락",
-    "코인 약세 배경: 연준 추가 인상 전망 · 현물 ETF 자금 이탈",
-    "달러/원 1,350.0원 (12/16 종가) · 미 10년물 약 4.9%"
+    "미국 증시: 나스닥 +4.1% · S&P500 +3.2% · 다우 +2.2% (12/17 마감)",
+    "엔비디아 +11%대 · 반도체지수 +8%대: 러트닉 청문회 뒤 칩 중국 유출 우려 완화",
+    "마이크론 실적 예상 상회(매출 $636억 · 조정 EPS $39.93) · 시간외 약 −5%",
+    "국제유가 약 +4% (중동 유조선 피격) · 11월 미 수입물가 전월비 +0.8% (하락 예상)",
+    "비트코인 약 $46,100 (+5%대) · 이더리움 약 $1,490 (+10%대)",
+    "달러/원 1,344.8원 (12/17 종가) · 미 10년물 약 4.98%"
   ],
   "schedule": [
-    {"when": "12/17 (목) 21:00", "what": "영국은행(BoE) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
-    {"when": "12/17 (목) 22:15", "what": "유럽중앙은행(ECB) 금리 결정", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
-    {"when": "12/18 (금) 06시쯤", "what": "마이크론(MU) 회계 1분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적"},
-    {"when": "12/18 (금) 06시쯤", "what": "나이키(NKE) 회계 2분기 실적 발표 (미 현지 12/17 장 마감 뒤)", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적 2점"},
-    {"when": "12/18 (금)", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
+    {"when": "12/18 (금) 낮", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"},
+    {"when": "12/25 (금) 17:00", "what": "디리빗 비트코인 분기 옵션 만기 (크리스마스)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개 (미 현지 12/30 14:00)", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"}
   ],
   "sources": [
-    "https://www.news1.kr/world/usa-canada/6389522",
-    "https://www.blockmedia.co.kr/archives/1180217",
-    "https://www.news1.kr/finance/market-exr/6389115",
-    "https://www.news1.kr/world/international-economy/6389516",
-    "https://www.blockmedia.co.kr/archives/1180225",
-    "https://newspim.com/news/view/20261216001235",
-    "https://www.tokenpost.kr/news/briefing/456678",
-    "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
-    "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "https://www.etoday.co.kr/news/view/2662451",
+    "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007",
+    "https://www.blockmedia.co.kr/archives/1180834",
+    "https://www.etoday.co.kr/news/view/2662453",
+    "https://www.news1.kr/finance/market-exr/6390544",
+    "https://www.news1.kr/world/international-economy/6390946",
+    "https://www.news1.kr/world/international-economy/6390945",
+    "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+    "https://www.federalreserve.gov/newsevents/calendar.htm",
     "https://www.bea.gov/news/schedule"
   ]
 }
