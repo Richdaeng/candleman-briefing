@@ -1,29 +1,28 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "overnight": [
-    "미국 증시: 나스닥 +4.1% · S&P500 +3.2% · 다우 +2.2% (12/17 마감)",
-    "엔비디아 +11%대 · 반도체지수 +8%대: 러트닉 청문회 뒤 칩 중국 유출 우려 완화",
-    "마이크론 실적 예상 상회(매출 $636억 · 조정 EPS $39.93) · 시간외 약 −5%",
-    "국제유가 약 +4% (중동 유조선 피격) · 11월 미 수입물가 전월비 +0.8% (하락 예상)",
-    "비트코인 약 $46,100 (+5%대) · 이더리움 약 $1,490 (+10%대)",
-    "달러/원 1,344.8원 (12/17 종가) · 미 10년물 약 4.98%"
+    "미국 증시: 나스닥 +1.9% · S&P500 +1.5% · 다우 +1.2% (12/18 마감)",
+    "마이크론 −6%대: 실적 호조에도 가이던스가 기대치 턱걸이",
+    "비트코인 $45,500선 (약 −1%) · 이더리움 $1,500선 (약 +0.5%)",
+    "달러/원 1,338.1원 (12/18 종가) · 미 10년물 4.98%",
+    "일본은행 12/18 기준금리 1.5%로 인상 (31년 만에 최고) · 추가 인상 시사",
+    "미시간대 12월 소비심리 확정치 56.4 (11월 51.5) · 1년 기대물가 3.5%"
   ],
   "schedule": [
-    {"when": "12/18 (금) 낮", "what": "일본은행(BoJ) 금리 결정 (12/17~18 회의)", "impact": 2, "why": "재지 않음 · 금통위와 같은 급으로 2점"},
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"},
-    {"when": "12/25 (금) 17:00", "what": "디리빗 비트코인 분기 옵션 만기 (크리스마스)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
-    {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개 (미 현지 12/30 14:00)", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"}
+    {"when": "12/25 (금) 17:00", "what": "데리빗 비트코인 분기 옵션 만기 (성탄절)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
+    {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개 (미 현지 12/30 14:00)", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 낮게 2점"}
   ],
   "sources": [
-    "https://www.etoday.co.kr/news/view/2662451",
-    "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007",
-    "https://www.blockmedia.co.kr/archives/1180834",
-    "https://www.etoday.co.kr/news/view/2662453",
-    "https://www.news1.kr/finance/market-exr/6390544",
-    "https://www.news1.kr/world/international-economy/6390946",
-    "https://www.news1.kr/world/international-economy/6390945",
-    "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-    "https://www.federalreserve.gov/newsevents/calendar.htm",
-    "https://www.bea.gov/news/schedule"
+    "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
+    "https://www.blockmedia.co.kr/archives/1181377",
+    "https://www.tokenpost.kr/news/briefing/457516",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646227",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+    "https://www.etoday.co.kr/news/view/2662722",
+    "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
+    "https://www.bea.gov/news/schedule",
+    "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "https://bitcoinist.com/bitcoin-options-expiry-christmas"
   ]
 }
