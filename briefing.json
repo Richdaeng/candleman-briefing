@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "overnight": [
     "미국 증시 휴장 (주말) · 직전 마감(12/18)은 3대 지수 상승",
-    "비트코인 $47,000선 · 이더리움 $1,550선 (19일 급반등)",
+    "비트코인 $46,800선 · 이더리움 $1,550선 (21일 새벽, 19일 급반등 뒤 횡보)",
+    "코인 공포탐욕지수 극단적 공포 구간 유지 · 비트코인 20일 $47,000 못 지킴",
     "달러/원 1,338.1원 (12/18 종가) · 미 10년물 4.98% (12/18 마감)",
-    "한미 정상회담(12/18 현지): 트럼프, 주한미군 철수 가능성 거론",
-    "이란 호르무즈 유조선 공격 확대 · 브렌트유 $90선 (12/18 마감)",
-    "EU 대러 제재에 쿠코인 포함 · 하이퍼리퀴드, 연동 지갑 웹 접속 제한"
+    "한미 정상회담(12/18 현지): 트럼프, 무역적자 해결 없으면 주한미군 철수 거론"
   ],
   "schedule": [
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"},
@@ -14,15 +13,15 @@
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개 (미 현지 12/30 14:00)", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 낮게 2점"}
   ],
   "sources": [
+    "https://www.tokenpost.kr/news/briefing/457842",
+    "https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026",
+    "https://www.blockmedia.co.kr/archives/1181615",
+    "https://biz.sbs.co.kr/amp/article/20000353808",
+    "https://www.hankyung.com/article/2026122012121",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+    "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data",
     "https://www.bea.gov/news/schedule",
     "https://www.federalreserve.gov/newsevents/2026-december.htm",
-    "https://www.tokenpost.kr/news/briefing/457697",
-    "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
-    "https://m.news.nate.com/view/20261218n23805",
-    "https://www.snmnews.com/news/articleView.html?idxno=578956",
-    "https://www.bondstats.org/daily/2026-12-18/",
-    "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-18-2026/",
-    "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
     "https://bitcoinworld.co.in/bitcoin-deribit-dec-25-options-expiry/"
   ]
 }
