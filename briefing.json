@@ -1,27 +1,29 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "overnight": [
-    "미국 증시: S&P500 +0.7% · 나스닥 +0.5% · 다우 +0.5% (4거래일 연속 상승)",
-    "비트코인 $44,781 (−4.4%) · 이더리움 $1,476 (−5.0%) (22일 새벽)",
-    "달러/원 1,332.4원 (12/21 종가) · 미 10년물 5% 재돌파",
-    "반도체 장비주 장중 약세 · 미 하원 대중국 수출통제 패키지 331대 0 통과(트럼프 서명 남음)",
-    "연준 1월 금리 인상 확률 85% 반영 · 23일 PCE 발표 대기",
-    "비트코인 현물 ETF 지난주 순유출 9.02억 달러 · 공포탐욕지수 극단적 공포"
+    "미국 증시: 나스닥 −1.1% · S&P500 −0.4% · 다우 보합 (나흘 상승 끝)",
+    "반도체지수 −4.6%: 미 의회 대중 칩 수출통제법 통과(서명 남음)",
+    "엔비디아 −4.6% ($134.93): S&P 신용등급 AA에서 AA−로 강등",
+    "비트코인 약 $48,000 (+7%) · 이더리움도 상승 (23일 07시 기준)",
+    "달러/원 1,339.3원 (12/22 종가) · 미 10년물 5% 웃돎",
+    "WTI $84.34 (+3.3%): 중동 유조선 · 에너지시설 피격 보도"
   ],
   "schedule": [
     {"when": "12/23 (수) 22:30", "what": "미국 11월 PCE 물가 · 3분기 GDP 3차 추정치 발표", "impact": 2, "why": "과거 발표 날 움직임 평소와 뚜렷한 차이 없음"},
-    {"when": "12/25 (금) 17:00", "what": "데리비트 비트코인 분기 옵션 만기 (성탄절)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
+    {"when": "12/25 (금) 03:00", "what": "미국 증시 성탄 전날 조기 마감 (25일 휴장)", "impact": 1, "why": "재지 않음 · 단축 · 휴장이라 낮게 1점"},
+    {"when": "12/25 (금) 17:00", "what": "데리비트 비트코인 분기 옵션 만기", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
+    {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (31일 휴장 · 1/4 10시 개장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 낮게 1점"},
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 낮게 2점"}
   ],
   "sources": [
-    "https://www.news1.kr/world/international-economy/6394457",
-    "https://www.blockmedia.co.kr/archives/1182054",
-    "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136",
-    "https://view.asiae.co.kr/article/2026122115595377539",
-    "https://www.snmnews.com/news/articleView.html?idxno=579020",
-    "https://www.tokenpost.kr/news/briefing/458316",
-    "https://cryptonews.net/news/bitcoin/33931289/",
-    "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+    "https://www.news1.kr/world/international-economy/6395823",
+    "https://www.fnnews.com/news/202612230627012947",
+    "https://m.sedaily.com/article/20129998",
+    "https://www.etoday.co.kr/news/view/2664255",
+    "https://www.blockmedia.co.kr/archives/1182550",
+    "https://www.news1.kr/finance/market-exr/6395434",
+    "https://www.snmnews.com/news/articleView.html?idxno=579096",
+    "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b",
     "https://www.bea.gov/news/schedule",
     "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   ]
