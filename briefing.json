@@ -1,30 +1,29 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "overnight": [
-    "미국 증시: 나스닥 +1.1% · S&P500 +0.8% · 다우 +0.7% (5만선 회복)",
-    "미중 무역휴전 6개월 연장에 랠리 · 전날 급락했던 반도체주 반등(엔비디아 +4%대)",
-    "미 11월 PCE 전년비 3.8% · 근원 3.4% (3년래 최고) · 1월 금리 인상 기대",
-    "칩 수출통제법: 의회 통과, 트럼프 서명 여부 고심 중",
-    "비트코인 약 $47,000 · 이더리움 약 $1,520 (24일 06시경)",
-    "달러/원 1,338.9원 (12/23 종가) · 미 10년물 5.0%대 · WTI −3.6%"
+    "미국 증시(24일 조기 마감): 나스닥 +0.6% · S&P500 +0.7% · 다우 +0.9%",
+    "미중 무역휴전 6개월 연장에 메타 · 알파벳 등 대형 기술주 강세",
+    "트럼프, AI 칩 수출통제법 서명 의사 밝힘 · 중국 보복 검토 · 반도체주 부진",
+    "비트코인 약 $48,500 (+3%) · 이더리움 약 $1,540 (+1%대) (25일 06시경)",
+    "달러/원 1,335.4원 (12/24 종가) · 미 10년물 5.03%",
+    "오늘 25일 성탄절: 한국 · 미국 증시 휴장 (28일 재개)"
   ],
   "schedule": [
-    {"when": "12/25 (금) 03:00", "what": "미국 증시 성탄 전날 조기 마감 (25일 미국 · 한국 증시 휴장)", "impact": 1, "why": "재지 않음 · 단축 · 휴장이라 낮게 1점"},
-    {"when": "12/25 (금) 17:00", "what": "비트코인 · 이더리움 분기 옵션 만기 (데리비트 · OKX · 바이비트)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
+    {"when": "12/25 (금) 17:00", "what": "비트코인 · 이더리움 분기 옵션 만기 (데리빗)", "impact": 1, "why": "재지 않음 · 옵션 만기라 낮게 1점"},
     {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (31일 휴장 · 1/4 10시 개장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 낮게 1점"},
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 낮게 2점"},
-    {"when": "01/06 (수) 00:00", "what": "미국 11월 JOLTS 구인 · 이직 발표", "impact": 1, "why": "재지 않음 · 작은 지표라 낮게 1점"}
+    {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"}
   ],
   "sources": [
-    "https://www.blockmedia.co.kr/archives/1183130",
-    "https://www.news1.kr/world/international-economy/6397298",
-    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "https://view.asiae.co.kr/article/2026122315334885756",
-    "https://www.blockmedia.co.kr/archives/1183145",
-    "https://www.blockmedia.co.kr/archives/1183126",
-    "https://www.tokenpost.kr/news/briefing/459799",
-    "https://www.etoday.co.kr/news/view/2664845",
+    "https://www.news1.kr/world/usa-canada/6398619",
+    "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+    "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+    "https://www.blockmedia.co.kr/archives/1183559",
+    "https://www.fnnews.com/news/202612241552219593",
+    "https://www.tokenpost.kr/news/briefing/460184",
+    "https://digitaltoday.co.kr/news/articleView.html?idxno=725468",
+    "https://www.bls.gov/schedule/news_release/empsit.htm",
     "https://www.federalreserve.gov/newsevents/2026-december.htm",
-    "https://www.bls.gov/schedule/news_release/jolts.htm"
+    "https://biz.heraldcorp.com/article/10972942"
   ]
 }
