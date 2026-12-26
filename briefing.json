@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "overnight": [
-    "미국 증시 25일 성탄절 휴장 · 한국 증시 주말 휴장 · 28일(월) 재개",
-    "비트코인 약 $49,400 (+2%대) · 이더리움 약 $1,576 (+2%대) (26일 05시경)",
-    "달러/원 1,335.4원 (12/24 종가) · 미 10년물 5.03% (24일 마감)",
-    "코인베이스, 입금 처리 결함 악용 인정 · 온체인 추정 약 $80M 유출 · 고객 자산 안전 밝힘",
-    "트럼프, AI 칩 수출통제법 서명 방침 · 중국 서명 시 보복 재경고 · 희토류 제한 검토 보도",
-    "미 현물 비트코인 ETF 24일 약 $282M 순유입"
+    "미국 · 한국 증시 휴장 (성탄절 · 주말) · 28일(월) 재개",
+    "비트코인 약 $49,300 (24시간 소폭 하락) · 이더리움 약 $1,575 (27일 00시경)",
+    "달러/원 1,335.4원 (12/24 종가 · 25일 성탄절 휴장)",
+    "비트코인 25일 $50,000 돌파 뒤 되밀려 26일 $49,000선 등락",
+    "코인베이스, 성탄절 입금 처리 결함 악용 인정 · 회사 자금 유출 · 고객 자금 영향 없다고 밝힘",
+    "온체인 추정 유출 8천만 달러대 · 회사는 금액 미확인"
   ],
   "schedule": [
     {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (31일 휴장 · 1/4 10시 개장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 낮게 1점"},
-    {"when": "12/31 (목)", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 낮게 2점"},
+    {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"},
     {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"}
   ],
   "sources": [
-    "https://www.tokenpost.kr/news/briefing/460481",
-    "https://www.blockmedia.co.kr/archives/1183796",
-    "https://mobile.newsis.com/view/NISX20261224_0003923369",
-    "https://www.fnnews.com/news/202612241552219593",
-    "https://tokenpost.kr/news/insights/460484",
+    "https://newsis.com/view/NISX20261224_0003923369",
+    "https://biz.sbs.co.kr/amp/article/20000354953",
+    "https://www.tokenpost.kr/news/briefing/460693",
+    "https://cryptoticker.io/en/crypto-market-december-26-2026/",
     "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-    "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
-    "https://biz.heraldcorp.com/article/10972942",
-    "https://www.bls.gov/schedule/2027/home.htm",
-    "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "https://www.jemin.com/news/articleView.html?idxno=855173",
+    "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "https://www.bls.gov/schedule/2027/01_sched.htm",
+    "https://news.mtn.co.kr/article/2026121710063167746"
   ]
 }
