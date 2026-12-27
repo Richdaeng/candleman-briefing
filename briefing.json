@@ -1,28 +1,31 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "overnight": [
-    "미국 · 한국 증시 휴장 (성탄절 · 주말) · 28일(월) 재개",
-    "비트코인 약 $49,300 (24시간 소폭 하락) · 이더리움 약 $1,575 (27일 00시경)",
+    "미국 증시 휴장 (주말) · 28일(월) 23:30 재개",
+    "비트코인 약 $50,000 · 이더리움 약 $1,600 (28일 새벽, 24시간 +1% 안팎)",
     "달러/원 1,335.4원 (12/24 종가 · 25일 성탄절 휴장)",
-    "비트코인 25일 $50,000 돌파 뒤 되밀려 26일 $49,000선 등락",
-    "코인베이스, 성탄절 입금 처리 결함 악용 인정 · 회사 자금 유출 · 고객 자금 영향 없다고 밝힘",
-    "온체인 추정 유출 8천만 달러대 · 회사는 금액 미확인"
+    "트럼프, 27일 트루스소셜에 AI 칩 수출통제법 서명 안 한다고 밝힘",
+    "서명 않고 발효는 허용 (거부권 미행사) · 24일 NBC 인터뷰에선 서명 뜻 밝혔음"
   ],
   "schedule": [
-    {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (31일 휴장 · 1/4 10시 개장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 낮게 1점"},
+    {"when": "12/28 (월) 22:30", "what": "미국 11월 상품무역수지 · 도매재고 예비치", "impact": 1, "why": "재지 않음 · 작은 지표라 1점"},
+    {"when": "12/29 (화)", "what": "한국 증시 12월 결산법인 배당락일", "impact": 1, "why": "재지 않음 · 국내 수급 일정이라 1점"},
+    {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (31일 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 낮게 1점"},
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"},
+    {"when": "01/01 (금)", "what": "미국 AI 칩 수출통제법 서명 · 거부권 시한 (보도 기준)", "impact": 2, "why": "재지 않음 · 시한은 보도 기준 2점"},
+    {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
     {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"}
   ],
   "sources": [
     "https://newsis.com/view/NISX20261224_0003923369",
     "https://biz.sbs.co.kr/amp/article/20000354953",
-    "https://www.tokenpost.kr/news/briefing/460693",
-    "https://cryptoticker.io/en/crypto-market-december-26-2026/",
-    "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "https://www.jemin.com/news/articleView.html?idxno=855173",
+    "https://www.tokenpost.kr/news/briefing/460998",
+    "https://www.tokenpost.kr/news/cryptocurrency/461007",
+    "https://www.coindesk.com/price/ethereum",
     "https://www.federalreserve.gov/newsevents/2026-december.htm",
-    "https://www.bls.gov/schedule/2027/01_sched.htm",
-    "https://news.mtn.co.kr/article/2026121710063167746"
+    "https://www.bls.gov/schedule/2027/home.htm",
+    "https://www.etoday.co.kr/news/view/2665252",
+    "https://biz.sbs.co.kr/amp/article/20000353397",
+    "https://www.etoday.co.kr/news/view/2665562"
   ]
 }
