@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "overnight": [
-    "미국 증시: 나스닥 −0.4% · S&P500 −0.2% · 다우 −0.1% (쿠바 · 칩 규제 우려)",
-    "비트코인 약 $48,500 (24시간 −3% 안팎) · 이더리움 약 $1,540 (−3.5% 안팎)",
-    "달러/원 1,335.8원 (12/28 종가) · 미 10년물 약 5.03%",
-    "미국, 쿠바 아바나항 군시설 · 조선소 타격 · 트럼프 '1단계는 끝 아님'",
-    "트럼프, AI 칩 수출통제법 서명 안 함 · 서명 없이 발효 허용",
-    "마운트곡스 연계 지갑서 BTC 3만4,358개 이동 · 매도는 미확인"
+    "미국 증시: 나스닥 −0.6% · S&P500 −0.3% · 다우 −0.1% (이틀째 하락)",
+    "비트코인 약 $47,900 (24시간 −1.4% 안팎) · 이더리움 약 $1,530 (−1.2% 안팎)",
+    "달러/원 1,330.3원 (12/29 종가) · 미 10년물 약 5.06%",
+    "반도체 약세: 필라델피아 반도체지수 −1.9% (금리 상승 부담)",
+    "구글, 제미나이 4 모델 2종 코드 탈취 공시 · 알파벳 하락",
+    "미 10년물 장중 5.1% 터치 · 연준 1월 인상 확률 80%대(CME)"
   ],
   "schedule": [
-    {"when": "12/29 (화)", "what": "한국 증시 12월 결산법인 배당락일 (기준일 12/31 종목)", "impact": 1, "why": "재지 않음 · 국내 수급 일정이라 1점"},
     {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (12/31 · 1/1 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
     {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"},
-    {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
-    {"when": "01/06 (수) 00:00", "what": "미국 12월 ISM 제조업 PMI", "impact": 1, "why": "재지 않음 · PMI는 작은 지표라 1점"},
-    {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"}
+    {"when": "01/01 (금)", "what": "미국 증시 신정 휴장 (12/31 정규장은 1/1 06:00 마감)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
+    {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장 (개장식으로 10시 시작)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
+    {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
+    {"when": "01/13 (수) 22:30", "what": "미국 12월 CPI (소비자물가지수)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"}
   ],
   "sources": [
-    "https://www.newspim.com/news/view/20261229000017",
-    "https://www.etoday.co.kr/news/view/2666084",
-    "https://www.blockmedia.co.kr/archives/1184420",
-    "https://www.tokenpost.kr/news/briefing/461441",
-    "https://view.asiae.co.kr/article/2026122815390000400",
-    "https://www.news1.kr/finance/market-exr/6400534",
-    "https://www.wikitree.co.kr/articles/1187134",
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "https://www.bls.gov/schedule/2027/home.htm",
-    "https://www.etoday.co.kr/news/view/2662324"
+    "https://m.news.nate.com/view/20261230n02807",
+    "https://seoul.co.kr/news/economy/2026/12/30/20261230500006",
+    "https://economybloc.com/article/132242/",
+    "https://www.tokenpost.kr/news/briefing/462019",
+    "https://www.blockmedia.co.kr/archives/1184888",
+    "https://view.asiae.co.kr/article/2026122915471981640",
+    "https://www.snmnews.com/news/articleView.html?idxno=579326",
+    "https://www.tokenpost.kr/news/insights/462028",
+    "https://www.goodkyung.com/news/articleView.html?idxno=294875",
+    "https://www.bls.gov/schedule/2027/home.htm"
   ]
 }
