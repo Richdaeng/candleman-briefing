@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "overnight": [
-    "미국 증시: 나스닥 −0.6% · S&P500 −0.3% · 다우 −0.1% (이틀째 하락)",
-    "비트코인 약 $47,900 (24시간 −1.4% 안팎) · 이더리움 약 $1,530 (−1.2% 안팎)",
-    "달러/원 1,330.3원 (12/29 종가) · 미 10년물 약 5.06%",
-    "반도체 약세: 필라델피아 반도체지수 −1.9% (금리 상승 부담)",
-    "구글, 제미나이 4 모델 2종 코드 탈취 공시 · 알파벳 하락",
-    "미 10년물 장중 5.1% 터치 · 연준 1월 인상 확률 80%대(CME)"
+    "미국 증시: 나스닥 −0.8% · S&P500 −0.8% · 다우 −1.0% (사흘째 하락)",
+    "비트코인 약 $48,400 (24시간 +1% 안팎) · 이더리움 약 $1,560 (+2% 안팎)",
+    "달러/원 1,333.0원 (12/30 종가)",
+    "연준 12월 의사록: 거의 전원 추가 인상 적절 · 일부 50bp 거론",
+    "엔비디아 −2.5% 등 반도체 · 기술주 약세 (추가 인상 우려)",
+    "한국 증시 · 외환시장 12/31 · 1/1 휴장 (1/4 오전 10시 개장)"
   ],
   "schedule": [
-    {"when": "12/30 (수)", "what": "한국 증시 올해 마지막 거래일 (12/31 · 1/1 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
-    {"when": "12/31 (목) 04:00", "what": "미국 12월 FOMC 의사록 공개", "impact": 2, "why": "재지 않음 · 결정이 아닌 의사록이라 2점"},
-    {"when": "01/01 (금)", "what": "미국 증시 신정 휴장 (12/31 정규장은 1/1 06:00 마감)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
-    {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장 (개장식으로 10시 시작)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
+    {"when": "12/31 (목)", "what": "한국 증시 · 외환시장 연말 휴장 (1/1 신정 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
+    {"when": "01/01 (금) 06:00", "what": "미국 증시 올해 마지막 장 마감 (1/1 신정 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
+    {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장 (평소보다 1시간 늦음)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
     {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
-    {"when": "01/13 (수) 22:30", "what": "미국 12월 CPI (소비자물가지수)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"}
+    {"when": "01/13 (수) 22:30", "what": "미국 12월 CPI (소비자물가지수)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"},
+    {"when": "01/14 (목)", "what": "한국은행 금통위 기준금리 결정", "impact": 2, "why": "주요 일정이나 과거 그날 움직임은 평소 수준"},
+    {"when": "01/14 (목) 15:00", "what": "TSMC 4분기 실적 설명회", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적이라 3점"}
   ],
   "sources": [
-    "https://m.news.nate.com/view/20261230n02807",
-    "https://seoul.co.kr/news/economy/2026/12/30/20261230500006",
-    "https://economybloc.com/article/132242/",
-    "https://www.tokenpost.kr/news/briefing/462019",
-    "https://www.blockmedia.co.kr/archives/1184888",
-    "https://view.asiae.co.kr/article/2026122915471981640",
-    "https://www.snmnews.com/news/articleView.html?idxno=579326",
-    "https://www.tokenpost.kr/news/insights/462028",
-    "https://www.goodkyung.com/news/articleView.html?idxno=294875",
-    "https://www.bls.gov/schedule/2027/home.htm"
+    "https://www.newspim.com/news/view/20261231000028",
+    "https://www.fnnews.com/news/202612310619177433",
+    "https://www.tokenpost.kr/news/insights/462635",
+    "https://www.blockmedia.co.kr/archives/1185417",
+    "https://www.snmnews.com/news/articleView.html?idxno=579391",
+    "https://www.newspim.com/news/view/20261230001042",
+    "https://www.bls.gov/schedule/news_release/empsit.htm",
+    "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "https://biz.sbs.co.kr/article/20000343023",
+    "https://investor.tsmc.com/english/quarterly-results/2026/q4"
   ]
 }
