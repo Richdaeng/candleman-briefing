@@ -1,16 +1,15 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "overnight": [
-    "미국 증시: 나스닥 −0.8% · S&P500 −0.8% · 다우 −1.0% (사흘째 하락)",
-    "비트코인 약 $48,400 (24시간 +1% 안팎) · 이더리움 약 $1,560 (+2% 안팎)",
-    "달러/원 1,333.0원 (12/30 종가)",
-    "연준 12월 의사록: 거의 전원 추가 인상 적절 · 일부 50bp 거론",
-    "엔비디아 −2.5% 등 반도체 · 기술주 약세 (추가 인상 우려)",
-    "한국 증시 · 외환시장 12/31 · 1/1 휴장 (1/4 오전 10시 개장)"
+    "미국 증시: 나스닥 −1.0% · S&P500 −0.9% · 다우 −0.9% (나흘째 하락)",
+    "비트코인 약 $49,000 (24시간 +2% 안팎) · 이더리움 약 $1,580 (+2% 안팎)",
+    "달러/원 1,325.9원 (12/31 종가) · 미 10년물 금리 5% 웃돌며 급등",
+    "NYT: 트럼프 이란 추가 공습 검토 (결정 전) · WTI · 브렌트 6~7% 급등",
+    "미국 정제구리 15% 관세 1/1 시행 · 프리포트맥모란 장중 10%대 급등",
+    "한국 · 미국 증시 1/1 신정 휴장 (다음 장 1/4 월)"
   ],
   "schedule": [
-    {"when": "12/31 (목)", "what": "한국 증시 · 외환시장 연말 휴장 (1/1 신정 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
-    {"when": "01/01 (금) 06:00", "what": "미국 증시 올해 마지막 장 마감 (1/1 신정 휴장)", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
+    {"when": "01/01 (금)", "what": "한국 · 미국 증시 신정 휴장", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
     {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장 (평소보다 1시간 늦음)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
     {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "01/13 (수) 22:30", "what": "미국 12월 CPI (소비자물가지수)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"},
@@ -18,15 +17,15 @@
     {"when": "01/14 (목) 15:00", "what": "TSMC 4분기 실적 설명회", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적이라 3점"}
   ],
   "sources": [
-    "https://www.newspim.com/news/view/20261231000028",
-    "https://www.fnnews.com/news/202612310619177433",
-    "https://www.tokenpost.kr/news/insights/462635",
-    "https://www.blockmedia.co.kr/archives/1185417",
-    "https://www.snmnews.com/news/articleView.html?idxno=579391",
-    "https://www.newspim.com/news/view/20261230001042",
+    "https://news.mtn.co.kr/article/2027010106145753502",
+    "https://www.etoday.co.kr/news/view/2667540",
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "https://www.tokenpost.kr/news/briefing/463297",
+    "https://www.blockmedia.co.kr/archives/1185842",
+    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066",
     "https://www.bls.gov/schedule/news_release/empsit.htm",
     "https://www.bls.gov/schedule/news_release/cpi.htm",
-    "https://biz.sbs.co.kr/article/20000343023",
+    "https://biz.sbs.co.kr/amp/article/20000343023",
     "https://investor.tsmc.com/english/quarterly-results/2026/q4"
   ]
 }
