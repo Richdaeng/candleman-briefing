@@ -1,31 +1,32 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "overnight": [
-    "미국 증시: 나스닥 −1.0% · S&P500 −0.9% · 다우 −0.9% (나흘째 하락)",
-    "비트코인 약 $49,000 (24시간 +2% 안팎) · 이더리움 약 $1,580 (+2% 안팎)",
-    "달러/원 1,325.9원 (12/31 종가) · 미 10년물 금리 5% 웃돌며 급등",
-    "NYT: 트럼프 이란 추가 공습 검토 (결정 전) · WTI · 브렌트 6~7% 급등",
-    "미국 정제구리 15% 관세 1/1 시행 · 프리포트맥모란 장중 10%대 급등",
-    "한국 · 미국 증시 1/1 신정 휴장 (다음 장 1/4 월)"
+    "미국 증시 신정 휴장 · 12/31 마감 나스닥 −1.0% · S&P500 −0.9% · 다우 −0.9%",
+    "비트코인 약 $49,000 · 이더리움 약 $1,600 (1/2 05시 기준)",
+    "달러/원 약 1,326원 (12/31 종가) · 미 10년물 5.2% (12/31 마감)",
+    "NYT 이란 공습 재개 검토 보도에 WTI +5.9% · 브렌트 +7.1% (12/31)",
+    "트럼프, 이란 공습 '임박한 것 없다' 언급 (12/31 현지)",
+    "미국 정제구리 15% 관세 1/1 시행 · 프리포트맥모란 +12%대 (12/31)"
   ],
   "schedule": [
-    {"when": "01/01 (금)", "what": "한국 · 미국 증시 신정 휴장", "impact": 1, "why": "재지 않음 · 휴장 안내라 1점"},
     {"when": "01/04 (월) 10:00", "what": "한국 증시 새해 첫 거래일 개장 (평소보다 1시간 늦음)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
+    {"when": "01/04 (월) 23:30", "what": "미국 증시 새해 첫 거래일 (신정 휴장 뒤 재개)", "impact": 1, "why": "재지 않음 · 개장 시각 안내라 1점"},
     {"when": "01/08 (금) 22:30", "what": "미국 12월 고용보고서 (비농업 고용)", "impact": 4, "why": "과거 발표 날 미 국채금리 변동 평소의 1.45배"},
     {"when": "01/13 (수) 22:30", "what": "미국 12월 CPI (소비자물가지수)", "impact": 4, "why": "과거 발표 날 미국 주식 변동 평소의 1.39배"},
     {"when": "01/14 (목)", "what": "한국은행 금통위 기준금리 결정", "impact": 2, "why": "주요 일정이나 과거 그날 움직임은 평소 수준"},
-    {"when": "01/14 (목) 15:00", "what": "TSMC 4분기 실적 설명회", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적이라 3점"}
+    {"when": "01/14 (목) 15:00", "what": "TSMC 4분기 실적 설명회", "impact": 3, "why": "재지 않음 · 반도체 대형주 실적이라 3점"},
+    {"when": "01/14 (목) 22:30", "what": "JP모건 4분기 실적 설명회", "impact": 2, "why": "재지 않음 · 그 밖의 큰 기업 실적이라 2점"}
   ],
   "sources": [
-    "https://news.mtn.co.kr/article/2027010106145753502",
-    "https://www.etoday.co.kr/news/view/2667540",
-    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    "https://www.tokenpost.kr/news/briefing/463297",
-    "https://www.blockmedia.co.kr/archives/1185842",
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066",
-    "https://www.bls.gov/schedule/news_release/empsit.htm",
-    "https://www.bls.gov/schedule/news_release/cpi.htm",
-    "https://biz.sbs.co.kr/amp/article/20000343023",
-    "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+    "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "https://ndaq.com/market-close-thursday-december-31-2026/",
+    "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
+    "https://www.news1.kr/finance/market-exr/6404708",
+    "https://www.tokenpost.kr/news/briefing/463738",
+    "https://bloomingbit.io/feed/news/127832",
+    "https://www.bls.gov/schedule/2027/01_sched.htm",
+    "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+    "https://biz.sbs.co.kr/amp/article/20000343023"
   ]
 }
